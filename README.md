@@ -4,7 +4,7 @@
 
 **技术文档（PDF，25 页）**：[`NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf`](NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf)
 
-**演示视频（MP4，6 分 41 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4)
+**演示视频（MP4，6 分 41 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4)（外挂字幕 [`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt)）
 
 ## 团队信息
 
