@@ -1,0 +1,12 @@
+dist
+node_modules
+legacy
+assets
+lib
+tests
+tools
+tmp
+output
+screenshots
+package-lock.json
+README.md

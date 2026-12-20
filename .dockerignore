@@ -1,0 +1,16 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+node_modules
+dist
+data
+legacy
+tmp
+output
+screenshots
+__pycache__
+*.pyc
+tests
+docs

@@ -1,0 +1,4 @@
+# Frontend: Node.js >= 20.19 (React + Vite + TypeScript), install with: npm install
+# Backend runtime uses Node.js built-in modules only.
+# Optional browser acceptance testing: Python >= 3.10.
+playwright>=1.48.0

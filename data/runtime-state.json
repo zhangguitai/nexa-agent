@@ -1,0 +1,5858 @@
+{
+  "tasks": [],
+  "approvals": [],
+  "audit": [
+    {
+      "id": "AUD-mxvp734h-zxv8",
+      "action": "knowledge.delete",
+      "target": "kb-user-mxvp6tdg-lgi9",
+      "detail": "删除用户文档《NEXA 企业版定价与 SLA 说明》并重建索引",
+      "time": "2026-12-20T10:23:19.697Z",
+      "prevHash": "50d5c9f180672e921412d86b92acdc2199f6c6d4ce1769f52b4362dc1d30138a",
+      "hash": "f40482a17eb59d6eea66a9ffbb157ae9d1fe979b83f0ca2a85069fb6e389e4da"
+    },
+    {
+      "id": "AUD-mxvp08qk-bcdc",
+      "action": "run.record",
+      "target": "RUN-MXVP08QK-4DF",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:18:00.380Z",
+      "prevHash": "660b29635ec9268138711ee1a42f1c8f096c41197ea2e1a30af945841136a79c",
+      "hash": "50d5c9f180672e921412d86b92acdc2199f6c6d4ce1769f52b4362dc1d30138a"
+    },
+    {
+      "id": "AUD-mxvozcij-tc6u",
+      "action": "run.record",
+      "target": "RUN-MXVOZCIJ-R4M",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:17:18.619Z",
+      "prevHash": "2d50722b77cef816b35abfbe1e042810b4b48183f45247e8d0040c2fae941664",
+      "hash": "660b29635ec9268138711ee1a42f1c8f096c41197ea2e1a30af945841136a79c"
+    },
+    {
+      "id": "AUD-mxvoyaul-3y24",
+      "action": "run.record",
+      "target": "RUN-MXVOYAUL-M3L",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:16:29.805Z",
+      "prevHash": "6cf587a6f2c4e21f40140261a1bda3f24648f8059fa940e8844bc5daa3a238d5",
+      "hash": "2d50722b77cef816b35abfbe1e042810b4b48183f45247e8d0040c2fae941664"
+    },
+    {
+      "id": "AUD-mxvonxx1-17on",
+      "action": "run.record",
+      "target": "RUN-MXVONXX1-OPF",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:08:26.485Z",
+      "prevHash": "70efd1d80d174833d088f89d4eae1566894556c15e8798b3d371dff799d8575d",
+      "hash": "6cf587a6f2c4e21f40140261a1bda3f24648f8059fa940e8844bc5daa3a238d5"
+    },
+    {
+      "id": "AUD-mxvontut-ixu4",
+      "action": "run.record",
+      "target": "RUN-MXVONTUT-OJB",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:08:21.221Z",
+      "prevHash": "400a056bb7eaf94345f92e90be8d1c134e555b6bb1508bcea0eaf4286bffcf4c",
+      "hash": "70efd1d80d174833d088f89d4eae1566894556c15e8798b3d371dff799d8575d"
+    },
+    {
+      "id": "AUD-mxvonpn9-6qyo",
+      "action": "run.record",
+      "target": "RUN-MXVONPN9-6LS",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:08:15.765Z",
+      "prevHash": "652ac153d5f8131cc3115160da1cf1be8133dc8cf1c1b01ec843fa1644ba4db7",
+      "hash": "400a056bb7eaf94345f92e90be8d1c134e555b6bb1508bcea0eaf4286bffcf4c"
+    },
+    {
+      "id": "AUD-mxvokrqb-is1r",
+      "action": "run.record",
+      "target": "RUN-MXVOKRQB-CG9",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:05:58.499Z",
+      "prevHash": "e575a059dce63eb934300e5e6e66a4de5cfe9c287ef3a7cdefce643f441a2a4b",
+      "hash": "652ac153d5f8131cc3115160da1cf1be8133dc8cf1c1b01ec843fa1644ba4db7"
+    },
+    {
+      "id": "AUD-mxvoker3-2kws",
+      "action": "run.record",
+      "target": "RUN-MXVOKER3-YZ1",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 5 条",
+      "time": "2026-12-20T10:05:41.679Z",
+      "prevHash": "ca9adf73ae160844828045cf92142a1abc410e4ee5c09cf3063076be126c8823",
+      "hash": "e575a059dce63eb934300e5e6e66a4de5cfe9c287ef3a7cdefce643f441a2a4b"
+    },
+    {
+      "id": "AUD-mxvojpau-7npp",
+      "action": "run.record",
+      "target": "RUN-MXVOJPAU-XAK",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 7 条",
+      "time": "2026-12-20T10:05:08.694Z",
+      "prevHash": "451761d205a1c0e614a3b3c17b80e8387d8d30d2dbf03229b9e603e58380ce67",
+      "hash": "ca9adf73ae160844828045cf92142a1abc410e4ee5c09cf3063076be126c8823"
+    },
+    {
+      "id": "AUD-mxvoj0wa-7ld5",
+      "action": "run.record",
+      "target": "RUN-MXVOJ0WA-Y83",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 5 条",
+      "time": "2026-12-20T10:04:37.066Z",
+      "prevHash": "56bc772c22af937a6750e59f7e304b83bb58daa59a6f8da669e988ab5058a4f3",
+      "hash": "451761d205a1c0e614a3b3c17b80e8387d8d30d2dbf03229b9e603e58380ce67"
+    },
+    {
+      "id": "AUD-mxvoi12o-8h3d",
+      "action": "run.record",
+      "target": "RUN-MXVOI12O-C1U",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 6 条",
+      "time": "2026-12-20T10:03:50.640Z",
+      "prevHash": "8e23eb22922754956d28364ae53636f1601c3cb45d97ef95e31c5829eff698f6",
+      "hash": "56bc772c22af937a6750e59f7e304b83bb58daa59a6f8da669e988ab5058a4f3"
+    },
+    {
+      "id": "AUD-mxvoi0ai-uwmp",
+      "action": "run.record",
+      "target": "RUN-MXVOI0AI-YGJ",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:03:49.626Z",
+      "prevHash": "d4a005ecb56a09b83ecb2cec1a7e0aa6ffaa45332df486eb90b226b1398271a0",
+      "hash": "8e23eb22922754956d28364ae53636f1601c3cb45d97ef95e31c5829eff698f6"
+    },
+    {
+      "id": "AUD-mxvoi07h-ptu8",
+      "action": "run.record",
+      "target": "RUN-MXVOI07H-L46",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T10:03:49.517Z",
+      "prevHash": "019289eba4c5f0d8feaa68d762b7f1946ec5111b0905d65c28017c4a2240ff8d",
+      "hash": "d4a005ecb56a09b83ecb2cec1a7e0aa6ffaa45332df486eb90b226b1398271a0"
+    },
+    {
+      "id": "AUD-mxvnkaas-vpnc",
+      "action": "run.record",
+      "target": "RUN-MXVNKAAS-AM2",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 2 条",
+      "time": "2026-12-20T09:37:36.292Z",
+      "prevHash": "a6c6428c2f6c1d70053d4626cc5562a1e2456d19069895181f86e5578bcdc1e7",
+      "hash": "019289eba4c5f0d8feaa68d762b7f1946ec5111b0905d65c28017c4a2240ff8d"
+    },
+    {
+      "id": "AUD-mxvnk2kj-paqo",
+      "action": "run.record",
+      "target": "RUN-MXVNK2KJ-W3Z",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T09:37:26.275Z",
+      "prevHash": "cb7695ab1f95bfb9d4611abdc7f27b3aa92f14b7644d889ba0e39d345a90ae44",
+      "hash": "a6c6428c2f6c1d70053d4626cc5562a1e2456d19069895181f86e5578bcdc1e7"
+    },
+    {
+      "id": "AUD-mxvnk2kd-i2gg",
+      "action": "run.record",
+      "target": "RUN-MXVNK2KC-A9V",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 2 条",
+      "time": "2026-12-20T09:37:26.269Z",
+      "prevHash": "e63094a3d1180602a7d48da8a935cf9697a6366a57c6b6ac307f883209e418db",
+      "hash": "cb7695ab1f95bfb9d4611abdc7f27b3aa92f14b7644d889ba0e39d345a90ae44"
+    },
+    {
+      "id": "AUD-mxvk37s8-g994",
+      "action": "run.record",
+      "target": "RUN-MXVK37S8-AX8",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T08:00:21.032Z",
+      "prevHash": "f3ef31da75ca22ac653fdd346d8ce9c1aca8400987f7f15413997323a56d19e4",
+      "hash": "e63094a3d1180602a7d48da8a935cf9697a6366a57c6b6ac307f883209e418db"
+    },
+    {
+      "id": "AUD-mxvk37s4-4j61",
+      "action": "run.record",
+      "target": "RUN-MXVK37S4-BST",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 4 条",
+      "time": "2026-12-20T08:00:21.028Z",
+      "prevHash": "ca1531d14995b85b0148eaff32834cf6859f279696b73bafb4df071d99dbc3a3",
+      "hash": "f3ef31da75ca22ac653fdd346d8ce9c1aca8400987f7f15413997323a56d19e4"
+    },
+    {
+      "id": "AUD-mxvk37s1-b6se",
+      "action": "run.record",
+      "target": "RUN-MXVK37S1-KZ7",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 0 条",
+      "time": "2026-12-20T08:00:21.025Z",
+      "prevHash": "55efb6d22c09224d566210fe4bd52ef53ef50697a4cde97ce3ddbd9b82d6975b",
+      "hash": "ca1531d14995b85b0148eaff32834cf6859f279696b73bafb4df071d99dbc3a3"
+    },
+    {
+      "id": "AUD-mxvk37ry-syos",
+      "action": "run.record",
+      "target": "RUN-MXVK37RY-VWU",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 0 条",
+      "time": "2026-12-20T08:00:21.022Z",
+      "prevHash": "4535fb8b371836a943d74a139653e6c252844ab2c532a483d9e3290d1d6258c6",
+      "hash": "55efb6d22c09224d566210fe4bd52ef53ef50697a4cde97ce3ddbd9b82d6975b"
+    },
+    {
+      "id": "AUD-mxvk37ru-eft7",
+      "action": "run.record",
+      "target": "RUN-MXVK37RU-GVD",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T08:00:21.018Z",
+      "prevHash": "37c0a7c3964d623c196b27770f9a19afa1d16b2c3f64bab1676ece65ec121339",
+      "hash": "4535fb8b371836a943d74a139653e6c252844ab2c532a483d9e3290d1d6258c6"
+    },
+    {
+      "id": "AUD-mxvk37rp-pfi1",
+      "action": "run.record",
+      "target": "RUN-MXVK37RP-DG2",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 2 条",
+      "time": "2026-12-20T08:00:21.013Z",
+      "prevHash": "f3b6a427a1302caed559e5974e363334642e52802eb7cb31cc28e65fabbd729f",
+      "hash": "37c0a7c3964d623c196b27770f9a19afa1d16b2c3f64bab1676ece65ec121339"
+    },
+    {
+      "id": "AUD-mxvk37rc-z9ez",
+      "action": "run.record",
+      "target": "RUN-MXVK37RC-YSK",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T08:00:21.000Z",
+      "prevHash": "04af374cf9f702fb57cc0cea501529758fc3d7f272dc5b320afac838320a7c24",
+      "hash": "f3b6a427a1302caed559e5974e363334642e52802eb7cb31cc28e65fabbd729f"
+    },
+    {
+      "id": "AUD-mxvk37r4-3wzn",
+      "action": "run.record",
+      "target": "RUN-MXVK37R4-GTD",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T08:00:20.992Z",
+      "prevHash": "760fccb7698ee5443b5cdea8ce17191c6f68d4b4e01ecd0edd85237b883ebba4",
+      "hash": "04af374cf9f702fb57cc0cea501529758fc3d7f272dc5b320afac838320a7c24"
+    },
+    {
+      "id": "AUD-mxvk2iwz-k807",
+      "action": "run.record",
+      "target": "RUN-MXVK2IWZ-GJ5",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 2 条",
+      "time": "2026-12-20T07:59:48.803Z",
+      "prevHash": "8b9c8ae7098161a26a1090fc4c0fdb3cf79a2205da3ab4e0f884b1ee530f0d1c",
+      "hash": "760fccb7698ee5443b5cdea8ce17191c6f68d4b4e01ecd0edd85237b883ebba4"
+    },
+    {
+      "id": "AUD-mxvk2iww-8ojq",
+      "action": "run.record",
+      "target": "RUN-MXVK2IWW-F60",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T07:59:48.800Z",
+      "prevHash": "c38ad54c58ce4c42769584d89fdb0867921bb999aae9aecf7ece260ed4c7453f",
+      "hash": "8b9c8ae7098161a26a1090fc4c0fdb3cf79a2205da3ab4e0f884b1ee530f0d1c"
+    },
+    {
+      "id": "AUD-mxvk2iwq-ahym",
+      "action": "run.record",
+      "target": "RUN-MXVK2IWQ-UG6",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T07:59:48.794Z",
+      "prevHash": "ed1dfa4ad198cde03dbf5cdb39324771228542c3d346c59cf07d9cda09234a5f",
+      "hash": "c38ad54c58ce4c42769584d89fdb0867921bb999aae9aecf7ece260ed4c7453f"
+    },
+    {
+      "id": "AUD-mxvk2iwl-zenh",
+      "action": "run.record",
+      "target": "RUN-MXVK2IWL-Q5C",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 2 条",
+      "time": "2026-12-20T07:59:48.789Z",
+      "prevHash": "db8ad0193ca392c03663cbb586c8191d1a400d24ed847eec2d25e15a69726fef",
+      "hash": "ed1dfa4ad198cde03dbf5cdb39324771228542c3d346c59cf07d9cda09234a5f"
+    },
+    {
+      "id": "AUD-mxvk2iw2-dtbs",
+      "action": "run.record",
+      "target": "RUN-MXVK2IW2-TX1",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 3 条",
+      "time": "2026-12-20T07:59:48.770Z",
+      "prevHash": "beaf4e12eb9abe6f647c7c64c5242280868e644dfdf5b727e664594c48197cbd",
+      "hash": "db8ad0193ca392c03663cbb586c8191d1a400d24ed847eec2d25e15a69726fef"
+    },
+    {
+      "id": "AUD-mxvk2ivu-x5tb",
+      "action": "run.record",
+      "target": "RUN-MXVK2IVU-AKX",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T07:59:48.762Z",
+      "prevHash": "56a41ed6c5c20c35ec3e118ed4be9fa1be12e68b90802a1405829e43b00627ab",
+      "hash": "beaf4e12eb9abe6f647c7c64c5242280868e644dfdf5b727e664594c48197cbd"
+    },
+    {
+      "id": "AUD-mxvk22hl-ymx0",
+      "action": "run.record",
+      "target": "RUN-MXVK22HL-GGU",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:27.513Z",
+      "prevHash": "ca7e9983e16262c24e89530ed54066bbe73db0a37739a00882d85189350c2287",
+      "hash": "56a41ed6c5c20c35ec3e118ed4be9fa1be12e68b90802a1405829e43b00627ab"
+    },
+    {
+      "id": "AUD-mxvk200g-rv7h",
+      "action": "run.record",
+      "target": "RUN-MXVK200G-GA7",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:24.304Z",
+      "prevHash": "0705e1dd81362a8748f8531fe00dc6c59ead7c298a4b334c746e42711d880508",
+      "hash": "ca7e9983e16262c24e89530ed54066bbe73db0a37739a00882d85189350c2287"
+    },
+    {
+      "id": "AUD-mxvk200d-fav1",
+      "action": "run.record",
+      "target": "RUN-MXVK200D-7OB",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:24.301Z",
+      "prevHash": "806ba7c4620bd525abec63df53eb7b94781bcdec0b975b7ccf7ffefb75e6fa2d",
+      "hash": "0705e1dd81362a8748f8531fe00dc6c59ead7c298a4b334c746e42711d880508"
+    },
+    {
+      "id": "AUD-mxvk200a-g0yu",
+      "action": "run.record",
+      "target": "RUN-MXVK200A-7JU",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:24.298Z",
+      "prevHash": "0b2817199eb9afe159ec0fa668e7fbf057fa063ecbf24d16ee1b6390c02afb8a",
+      "hash": "806ba7c4620bd525abec63df53eb7b94781bcdec0b975b7ccf7ffefb75e6fa2d"
+    },
+    {
+      "id": "AUD-mxvk2007-llyc",
+      "action": "run.record",
+      "target": "RUN-MXVK2007-1F5",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:24.295Z",
+      "prevHash": "014685d58420b67c426c2596f5eeea2a2d98661d5aaf1084cb14c6ccc0fbd05a",
+      "hash": "0b2817199eb9afe159ec0fa668e7fbf057fa063ecbf24d16ee1b6390c02afb8a"
+    },
+    {
+      "id": "AUD-mxvk1zzx-tw81",
+      "action": "run.record",
+      "target": "RUN-MXVK1ZZX-080",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:59:24.285Z",
+      "prevHash": "03d70992bd7a458e0d85307525e3f713593136c002407b887e53d46c8c4a1020",
+      "hash": "014685d58420b67c426c2596f5eeea2a2d98661d5aaf1084cb14c6ccc0fbd05a"
+    },
+    {
+      "id": "AUD-mxvjybtk-z3jo",
+      "action": "run.record",
+      "target": "RUN-MXVJYBTK-M9Q",
+      "detail": "NEXA 多智能体 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T07:56:32.984Z",
+      "prevHash": "529c90fdb77021dc4d493a80a35fa415cdf098889651b6ee084c30417edccb72",
+      "hash": "03d70992bd7a458e0d85307525e3f713593136c002407b887e53d46c8c4a1020"
+    },
+    {
+      "id": "AUD-mxvjybte-50f9",
+      "action": "run.record",
+      "target": "RUN-MXVJYBTE-NGP",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 1 条",
+      "time": "2026-12-20T07:56:32.978Z",
+      "prevHash": "fe28078e5b021f12ad2427b3485442676521d0cd5685b50f047ed358572d281b",
+      "hash": "529c90fdb77021dc4d493a80a35fa415cdf098889651b6ee084c30417edccb72"
+    },
+    {
+      "id": "AUD-mxvjqi0g-97le",
+      "action": "run.record",
+      "target": "RUN-MXVJQI0G-T5O",
+      "detail": "NEXA Agent 完成任务，状态 success，证据 5 条",
+      "time": "2026-12-20T07:50:27.760Z",
+      "prevHash": "6002fb14ce37460d1d2c9f296e29a4beb12c18bce3e8952f212b7ad4f1e7d0a4",
+      "hash": "fe28078e5b021f12ad2427b3485442676521d0cd5685b50f047ed358572d281b"
+    },
+    {
+      "id": "AUD-mxvjoo8u-1306",
+      "action": "run.record",
+      "target": "RUN-MXVJOO8U-SSR",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:49:02.526Z",
+      "prevHash": "3f6d78f18ee90343b56092282874be9fddc4655b5906c54872614f865a46c597",
+      "hash": "6002fb14ce37460d1d2c9f296e29a4beb12c18bce3e8952f212b7ad4f1e7d0a4"
+    },
+    {
+      "id": "AUD-mxvjo7c9-bqas",
+      "action": "run.record",
+      "target": "RUN-MXVJO7C9-DQD",
+      "detail": "NEXA Agent 完成任务，状态 failed，证据 0 条",
+      "time": "2026-12-20T07:48:40.617Z",
+      "prevHash": "GENESIS",
+      "hash": "3f6d78f18ee90343b56092282874be9fddc4655b5906c54872614f865a46c597"
+    }
+  ],
+  "runs": [
+    {
+      "id": "RUN-MXVP08QK-4DF",
+      "name": "分析本周 AI Agent 竞品动态，输出市场机会与风险简报。围绕「分析本周 AI Agent 竞品」完成以下流程：任务触发（分析本周 AI Agent 竞品动态，",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 9175,
+      "duration": "9.2s",
+      "tokens": "—",
+      "time": "2026-12-20T10:18:00.380Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 452,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 9175,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 9175,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 9175,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 9175,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 476 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 476,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOZCIJ-R4M",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 9190,
+      "duration": "9.2s",
+      "tokens": "—",
+      "time": "2026-12-20T10:17:18.619Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 461,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 9189,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 9189,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 9189,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 9189,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 476 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 476,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOYAUL-M3L",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 8473,
+      "duration": "8.5s",
+      "tokens": "—",
+      "time": "2026-12-20T10:16:29.805Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 19,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：项目运营指标（实时）、2026 Q4 增长运营手册、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 484,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 8472,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 8473,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 8473,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 437 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据与渠道等 3 项分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**渠道表现**\n- 第一增长渠道为产品内邀请，占新增团队 38.2%。\n- 运营周报需要同时展示漏斗转化、渠道质量与流失原因，并对异常指标给出归因假设。\n- 核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**留存分析**\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- 模板复用率是新用户激活的关键",
+      "outputChars": 437,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVONXX1-OPF",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存与渠道数据",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 5258,
+      "duration": "5.3s",
+      "tokens": "—",
+      "time": "2026-12-20T10:08:26.485Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：项目运营指标（实时）、2026 Q4 增长运营手册、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 462,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 5258,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 5258,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 5258,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 5258,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 460 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据与渠道等 3 项分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**渠道表现**\n- 第一增长渠道为产品内邀请，占新增团队 38.2%。\n- 运营周报需要同时展示漏斗转化、渠道质量与流失原因，并对异常指标给出归因假设。\n- 核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**留存分析**\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- 模板复用率是新用户激活的关键",
+      "outputChars": 460,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVONTUT-OJB",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 5450,
+      "duration": "5.5s",
+      "tokens": "—",
+      "time": "2026-12-20T10:08:21.221Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 461,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 5449,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 5450,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 5450,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 5450,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 476 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 476,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVONPN9-6LS",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 5008,
+      "duration": "5.0s",
+      "tokens": "—",
+      "time": "2026-12-20T10:08:15.765Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 11,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：项目运营指标（实时）、2026 Q4 增长运营手册、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 466,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 5007,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 5008,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 5008,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 437 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据与渠道等 3 项分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**渠道表现**\n- 第一增长渠道为产品内邀请，占新增团队 38.2%。\n- 运营周报需要同时展示漏斗转化、渠道质量与流失原因，并对异常指标给出归因假设。\n- 核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**留存分析**\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- 模板复用率是新用户激活的关键",
+      "outputChars": 437,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOKRQB-CG9",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 4614,
+      "duration": "4.6s",
+      "tokens": "3827 tok",
+      "time": "2026-12-20T10:05:58.499Z",
+      "mode": "llm",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 425,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 740,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 740,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 安全护栏 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 835,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 1585,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 1675,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 3 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4614,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 4614,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，2 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 4614,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：2026 Q4 增长运营手册、客户成功模板库使用说明、客户反馈主题聚类（11 月）",
+          "status": "done"
+        },
+        {
+          "t": 4614,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "LLM 模式 · 证据 3 条 · 输出 1154 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "我来汇总本周产品运营数据，先获取实时指标。指标已获取。为了给周报补充渠道归因和留存下滑的背景，我再检索一下知识库中的相关情报。# 产品运营周报（2026-11-08 至 2026-11-14）\n\n## 一、核心结论\n\n本周增长面整体向好：**活跃团队 1,286 个（+12.4%）**，激活率与拉新同步改善；**唯一负向信号是周留存 74.6%（-1.1pt）**，需作为下周首要观察项。\n\n## 二、关键指标\n\n| 指标 | 本周 | 环比 | 判断 |\n|---|---|---|---|\n| 活跃团队数 | 1,286 | +12.4% | ✅ 北极星指标，双位数增长 |\n| 激活率（产品口径） | 61.8% | +3.2pt ",
+      "outputChars": 1154,
+      "review": null,
+      "usage": {
+        "prompt_tokens": 3160,
+        "completion_tokens": 667,
+        "total_tokens": 3827,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "prompt_cache_hit_tokens": 1280,
+        "prompt_cache_miss_tokens": 1880
+      },
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOKER3-YZ1",
+      "name": "生成一份本周产品运营周报，汇总活跃、激活、留存和渠道表现。任务触发，明确周报框架，拉取核心指标，汇总渠道表现，环比同比分析，校验数据口径，撰写周报正文，归档通知",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 12369,
+      "duration": "12.4s",
+      "tokens": "—",
+      "time": "2026-12-20T10:05:41.679Z",
+      "mode": "llm",
+      "sources": 5,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "研究循环",
+          "完成第 1 轮工具调用，证据来源 5 个"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "研究循环",
+          "完成第 2 轮工具调用，证据来源 5 个"
+        ],
+        [
+          "审查后补检索",
+          "Reviewer 触发 Researcher 补充检索，当前证据 5 个"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "researcher_loop",
+          "label": "研究循环",
+          "detail": "完成第 1 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "researcher_loop",
+          "label": "研究循环",
+          "detail": "完成第 2 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "name": "review_replan",
+          "label": "审查后补检索",
+          "detail": "Reviewer 触发 Researcher 补充检索，当前证据 5 个",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 2295,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "5 步：明确周报框架与数据口径 → 拉取核心指标数据 → 汇总渠道表现并做环比同比分析 → 校验数据口径与异常值 → 撰写周报正文并归档通知",
+          "status": "done"
+        },
+        {
+          "t": 2295,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 5 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 2295,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 3146,
+          "event": "note",
+          "label": "Researcher 研究摘要",
+          "detail": "I'll start by pulling the core metrics and checking the knowledge base for reporting standards and metric definitions.",
+          "status": "done"
+        },
+        {
+          "t": 3239,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 3335,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 3426,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 3426,
+          "event": "trace",
+          "label": "研究循环",
+          "detail": "完成第 1 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "t": 4334,
+          "event": "note",
+          "label": "Researcher 研究摘要",
+          "detail": "核心指标已获取。接下来我会深入查看渠道明细和留存归因，并核对指标定义。",
+          "status": "done"
+        },
+        {
+          "t": 4421,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4517,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4517,
+          "event": "trace",
+          "label": "研究循环",
+          "detail": "完成第 2 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "t": 4517,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 5 条：2026 Q4 增长运营手册、客户反馈主题聚类（11 月）、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 4517,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 5 个来源",
+          "status": "done"
+        },
+        {
+          "t": 4517,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 5552,
+          "event": "handoff",
+          "label": "reviewer → researcher",
+          "detail": "根据审查缺口触发补充检索 · 未提供实际周报正文或交付物，无法核验活跃、激活、留存、渠道四类指标是否齐全；缺少本周核心指标数据及环比、同比数值，无法验证分析结论；未说明数据口径（如周活跃团队数、激活定义、留存窗口）及与上周一致性校验结果；未给出渠道表现明细与渠道质量评估，也无异常值识别和归因假设",
+          "status": "running"
+        },
+        {
+          "t": 5650,
+          "event": "trace",
+          "label": "审查后补检索",
+          "detail": "Reviewer 触发 Researcher 补充检索，当前证据 5 个",
+          "status": "done"
+        },
+        {
+          "t": 7052,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "补检索完成并进入复审 · 5 个来源",
+          "status": "done"
+        },
+        {
+          "t": 7052,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.42 · 缺口：缺少本周实际核心指标数据（周活跃团队数、激活率、留存率、渠道转化等），无法支撑环比同比分析与周报正文撰写；未提供上周/去年同期基线数据，环比同比分析无法执行；未明确各指标口径定义（如活跃团队、激活、7日留存的统计规则），无法完成口径校验与一致性比对；缺少渠道维度明细数据（各渠道量级、质量、成本），渠道表现汇总无数据来源",
+          "status": "done"
+        },
+        {
+          "t": 7052,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.42",
+          "status": "done"
+        },
+        {
+          "t": 7052,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 7352,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 12369,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 12369,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，7 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 12369,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 12369,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "LLM 模式 · 证据 5 条 · 输出 2794 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "# 本周产品运营周报（框架 + 数据待补充版）\n\n> **交付状态说明**：本次任务已触发，但**核心指标数据、基线数据、口径定义、渠道明细均未提供**（见文末“审查缺口”）。因此本交付物为**可直接填入数据的周报框架与口径校验清单**，不包含任何未经证实的数字。所有 `【待补充】` 处需由数据侧回填后方可发布。\n\n---\n\n## 一、结论（先看这里）\n\n1. **本周周报暂无法出具结论性判断**：缺少周活跃团队数、激活率、留存率、渠道转化等实际数据，以及上周/去年同期基线，环比同比分析无法执行。\n2. **框架与口径已就绪**：依据《2026 Q4 增长运营手册》，本周报以 **周活跃团队数为北极星指标**，围绕 **新用户首日激",
+      "outputChars": 2794,
+      "review": {
+        "gaps": [
+          "缺少本周实际核心指标数据（周活跃团队数、激活率、留存率、渠道转化等），无法支撑环比同比分析与周报正文撰写",
+          "未提供上周/去年同期基线数据，环比同比分析无法执行",
+          "未明确各指标口径定义（如活跃团队、激活、7日留存的统计规则），无法完成口径校验与一致性比对",
+          "缺少渠道维度明细数据（各渠道量级、质量、成本），渠道表现汇总无数据来源"
+        ],
+        "score": 0.42,
+        "passed": false
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOJPAU-XAK",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 17284,
+      "duration": "17.3s",
+      "tokens": "—",
+      "time": "2026-12-20T10:05:08.694Z",
+      "mode": "llm",
+      "sources": 7,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "研究循环",
+          "完成第 1 轮工具调用，证据来源 5 个"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "研究循环",
+          "完成第 2 轮工具调用，证据来源 5 个"
+        ],
+        [
+          "审查后补检索",
+          "Reviewer 触发 Researcher 补充检索，当前证据 7 个"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "researcher_loop",
+          "label": "研究循环",
+          "detail": "完成第 1 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "researcher_loop",
+          "label": "研究循环",
+          "detail": "完成第 2 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "name": "review_replan",
+          "label": "审查后补检索",
+          "detail": "Reviewer 触发 Researcher 补充检索，当前证据 7 个",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 2408,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "5 步：{\"step\":1,\"action\":\"确定竞品范围与对比维度\",\"detail\":\"列出3-5个核心竞品（直接竞品、间接竞品、替代方案），明确对比维度：目标用 → {\"step\":2,\"action\":\"收集竞品公开与内部数据\",\"detail\":\"通过官网、定价页、应用商店评论、财报、行业报告、销售访谈、客户流失原因等渠 → {\"step\":3,\"action\":\"识别机会点\",\"detail\":\"从竞品未覆盖的用户场景、功",
+          "status": "done"
+        },
+        {
+          "t": 2408,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 5 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 2408,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 3395,
+          "event": "note",
+          "label": "Researcher 研究摘要",
+          "detail": "我会先检索知识库中的竞品情报，并查看实时运营指标。",
+          "status": "done"
+        },
+        {
+          "t": 3489,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 3573,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 3573,
+          "event": "trace",
+          "label": "研究循环",
+          "detail": "完成第 1 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "t": 4332,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4437,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4437,
+          "event": "trace",
+          "label": "研究循环",
+          "detail": "完成第 2 轮工具调用，证据来源 5 个",
+          "status": "done"
+        },
+        {
+          "t": 4437,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 5 条：AI Agent 产品竞品追踪、企业数据安全与权限规范、Agent Studio 2.4 发布说明",
+          "status": "done"
+        },
+        {
+          "t": 4437,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 5 个来源",
+          "status": "done"
+        },
+        {
+          "t": 4437,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 6282,
+          "event": "handoff",
+          "label": "reviewer → researcher",
+          "detail": "根据审查缺口触发补充检索 · 未提供实际交付物内容，无法验证是否完成竞品范围界定（3-5个直接/间接/替代竞品）及对比维度定义；缺少竞品数据来源与证据链：官网、定价页、应用商店评论、财报、行业报告、销售访谈、流失原因等渠道的采集结果未呈现，结论缺乏可追溯依据；机会点未按计划要求落到具体场景/功能短板/定价空档/服务缺口/区域细分空白，且未评估机会规模与可获取性；风险点未标注发生概率与影响程度，也未覆盖降价、功能迭代、渠道封锁、专利合规、",
+          "status": "running"
+        },
+        {
+          "t": 6389,
+          "event": "trace",
+          "label": "审查后补检索",
+          "detail": "Reviewer 触发 Researcher 补充检索，当前证据 7 个",
+          "status": "done"
+        },
+        {
+          "t": 8532,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "补检索完成并进入复审 · 7 个来源",
+          "status": "done"
+        },
+        {
+          "t": 8532,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.32 · 缺口：竞品范围未落地：仅有一条泛化的竞品追踪情报，未列出3-5个具体竞品（直接/间接/替代方案）及其名称、定位、目标客户与对比维度，步骤1未完成。；缺少竞品定价与套餐数据：仅有自身商业化定价的片段（公益折扣、知识库容量等），无竞品价格带、计费模式、定价空档的对比证据，无法支撑定价机会/风险判断。；缺少竞品功能与路线图证据：仅提及多Agent协作、可视化编排、权限审计等方向，无版本、发布时间、功能覆盖度矩阵，无法评估功",
+          "status": "done"
+        },
+        {
+          "t": 8532,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.32",
+          "status": "done"
+        },
+        {
+          "t": 8532,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 8967,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 17282,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 17284,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，6 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 17284,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 17284,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "LLM 模式 · 证据 7 条 · 输出 3905 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "# AI Agent 产品竞品机会与风险分析\n\n## 一、结论（先看这里）\n\n**总体判断：当前证据只够支撑“方向性机会假设”，不足以支撑“竞品机会与风险的量化结论”。**\n\n- **可初步确认的差异机会（中等置信度）**：低门槛中文工作流编排 + 过程可解释性（可观测性）。依据是竞品追踪情报显示竞品近期重点集中在多 Agent 协作、可视化编排、企业级权限审计，而客户最关注可观测性、数据隔离与 SaaS 工具连接数量——这两组信息之间存在可切入的缝隙。\n- **可初步确认的能力基础（高置信度，来自内部产品文档）**：Agent Studio 2.4 已具备工作流版本管理、人工审批节点、运行回放，并支持飞书、企业微信、Notion ",
+      "outputChars": 3905,
+      "review": {
+        "gaps": [
+          "竞品范围未落地：仅有一条泛化的竞品追踪情报，未列出3-5个具体竞品（直接/间接/替代方案）及其名称、定位、目标客户与对比维度，步骤1未完成。",
+          "缺少竞品定价与套餐数据：仅有自身商业化定价的片段（公益折扣、知识库容量等），无竞品价格带、计费模式、定价空档的对比证据，无法支撑定价机会/风险判断。",
+          "缺少竞品功能与路线图证据：仅提及多Agent协作、可视化编排、权限审计等方向，无版本、发布时间、功能覆盖度矩阵，无法评估功能快速迭代威胁。",
+          "缺少市场与客户侧数据：无应用商店评论、财报、行业报告、销售访谈、客户流失原因等来源，客户关注点（可观测性、数据隔离、连接数量）无量化支撑。"
+        ],
+        "score": 0.32,
+        "passed": false
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOJ0WA-Y83",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 4336,
+      "duration": "4.3s",
+      "tokens": "3321 tok",
+      "time": "2026-12-20T10:04:37.066Z",
+      "mode": "llm",
+      "sources": 5,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done",
+          "policy": "业务指标读取 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 383,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 842,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 842,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 安全护栏 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 930,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 1018,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 4334,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 4335,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，3 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 4335,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 5 条：2026 Q4 增长运营手册、运营周报质量检查清单、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 4336,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "LLM 模式 · 证据 5 条 · 输出 1307 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "我会先获取实时指标数据，再结合知识库中的统计口径和背景信息生成周报。# 产品运营周报（2026-11-08 至 2026-11-14）\n\n**数据来源：** 产品运营仪表盘实时指标（product / growth 两个范围），统计周期 2026-11-08 至 2026-11-14。\n\n## 一、核心结论\n\n本周北极星指标**周活跃团队 1,286 个，环比 +12.4%**，增长健康；激活端同步改善（产品口径 +3.2pt、增长口径 +2.6pt），但**周留存 74.6%，环比 -1.1pt，是本周唯一走弱的指标**，需要重点归因。渠道上「产品内邀请」以 38.2% 占比居首，与增长手册中\"团队邀请率\"这一核心抓手方向一致。\n",
+      "outputChars": 1307,
+      "review": null,
+      "usage": {
+        "prompt_tokens": 2517,
+        "completion_tokens": 804,
+        "total_tokens": 3321,
+        "prompt_tokens_details": {
+          "cached_tokens": 896
+        },
+        "prompt_cache_hit_tokens": 896,
+        "prompt_cache_miss_tokens": 1621
+      },
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOI12O-C1U",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现，并识别机会与风险。围绕「生成本周产品运营周报，汇总活跃、」完成以下流程：任务触发（生成本周产品运营周报，汇总活",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 2,
+      "duration": "2ms",
+      "tokens": "—",
+      "time": "2026-12-20T10:03:50.640Z",
+      "mode": "demo",
+      "sources": 6,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 企业知识检索 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 4 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 6 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 6 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，14 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 6 条 · 输出 740 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 5 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**运营数据概览**\n- 周活跃团队 1",
+      "outputChars": 740,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOI0AI-YGJ",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 2,
+      "duration": "2ms",
+      "tokens": "—",
+      "time": "2026-12-20T10:03:49.626Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 476 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 476,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVOI07H-L46",
+      "name": "生成本周产品运营周报，汇总活跃、激活、留存和渠道表现",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 13,
+      "duration": "13ms",
+      "tokens": "—",
+      "time": "2026-12-20T10:03:49.517Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 11,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：项目运营指标（实时）、2026 Q4 增长运营手册、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 11,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 12,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 13,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 13,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 437 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据与渠道等 3 项分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**渠道表现**\n- 第一增长渠道为产品内邀请，占新增团队 38.2%。\n- 运营周报需要同时展示漏斗转化、渠道质量与流失原因，并对异常指标给出归因假设。\n- 核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**留存分析**\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- 模板复用率是新用户激活的关键",
+      "outputChars": 437,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVNKAAS-AM2",
+      "name": "生成本周运营周报",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 12,
+      "duration": "12ms",
+      "tokens": "—",
+      "time": "2026-12-20T09:37:36.292Z",
+      "mode": "demo",
+      "sources": 2,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 10,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 2 条：项目运营指标（实时）、2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 10,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 11,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 12,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 4 条论断逐句核验，4 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 12,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 2 条 · 输出 202 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 202,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVNK2KJ-W3Z",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T09:37:26.275Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索定价与商业模式资料"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：企业版定价与商务政策",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 3 条论断逐句核验，3 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 180 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 定价分析\n\n**定价与商业模式**\n- 企业版按团队席位计费，标准版每人每月 68 元，专业版 128 元，包含更高额度与专属支持。\n- 年付客户可享 8 折优惠，教育与非营利机构可申请公益折扣。\n- 合同期一年起，支持私有化部署与数据不出域方案。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 180,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVNK2KC-A9V",
+      "name": "生成本周运营周报",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 14,
+      "duration": "14ms",
+      "tokens": "—",
+      "time": "2026-12-20T09:37:26.268Z",
+      "mode": "demo",
+      "sources": 2,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 12,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 2 条：项目运营指标（实时）、2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 12,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 13,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 14,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 4 条论断逐句核验，4 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 14,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 2 条 · 输出 202 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 202,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37S8-AX8",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.032Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 3 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 3 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 10 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 476 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 476,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37S4-BST",
+      "name": "竞品的留存和渠道怎么样？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.028Z",
+      "mode": "demo",
+      "sources": 4,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索竞品与市场情报"
+        ],
+        [
+          "读取项目指标",
+          "获取分渠道转化数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索竞品与市场情报",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取分渠道转化数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 企业知识检索 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索竞品与市场情报",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取分渠道转化数据",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 4 条：AI Agent 产品竞品追踪、项目运营指标（实时）、2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 4 条 · 输出 398 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 竞品与渠道等 3 项分析\n\n**竞品动态**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计。\n- 客户最关注可观测性、数据隔离和 SaaS 工具连接数量。\n- 差异机会在于低门槛中文工作流与过程可解释性。\n\n**渠道表现**\n- 第一增长渠道为产品内邀请，占新增团队 38.2%。\n- 运营周报需要同时展示漏斗转化、渠道质量与流失原因，并对异常指标给出归因假设。\n- 核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n**留存分析**\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- 模板复用率是新用户激活的关键预测指标，未复用模板的团队 7 日留存显著偏低。\n- 运营周报需要同时展示漏斗",
+      "outputChars": 398,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37S1-KZ7",
+      "name": "帮我介绍一下你自己",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.025Z",
+      "mode": "demo",
+      "sources": 0,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索产品能力说明"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索产品能力说明",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索产品能力说明",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "未命中知识库来源",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 0 条 · 输出 360 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### NEXA 能为你做什么\n\n我是 **NEXA**，一个面向企业团队的 AI Agent 工作台助手。我能帮你做这些事：\n- **智能对话与任务规划**：理解目标后自主拆解步骤、调用工具并交付结构化结果（如周报、竞品分析、会议纪要）。\n- **企业知识检索（RAG）**：基于知识库做语义检索，回答带证据来源与相关度分数。\n- **多模态创作**：上传图片做视觉分析，支持语音输入与朗读。\n- **多工具协作**：连接飞书、企业微信、Notion、GitHub 等，通过工具调用完成跨系统任务。\n- **安全可控**：内置提示词注入检测、隐私脱敏与内容兜底，全过程可追溯。\n\n你可以直接用自然语言提需求，例如「分析竞品的机会和风险」「",
+      "outputChars": 360,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37RY-VWU",
+      "name": "你好",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.022Z",
+      "mode": "demo",
+      "sources": 0,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "2 步：理解目标与交付标准 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "未命中知识库来源",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 0 条 · 输出 121 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 你好呀\n\n你好！我是 **NEXA**，很高兴为你服务。\n\n我可以直接帮你分析业务问题、生成报告、检索知识库、处理图片或规划任务。试试这样问我：\n- 「分析竞品的机会和风险」\n- 「生成本周运营周报」\n- 「客户反馈里有哪些高频问题」",
+      "outputChars": 121,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37RU-GVD",
+      "name": "客户反馈里有哪些高频问题",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.018Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索客户反馈主题"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索客户反馈主题",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索客户反馈主题",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：客户反馈主题聚类（11 月）",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 2 条论断逐句核验，2 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 152 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 客户反馈分析\n\n**客户反馈要点**\n- 本月反馈中频率最高的问题依次是工作流节点配置学习成本、飞书通知格式不灵活、运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 152,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37RP-DG2",
+      "name": "生成本周运营周报",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 9,
+      "duration": "9ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.013Z",
+      "mode": "demo",
+      "sources": 2,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 9,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 2 条：项目运营指标（实时）、2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 9,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 9,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 9,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 4 条论断逐句核验，4 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 9,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 2 条 · 输出 202 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 202,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37RC-YSK",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:21.000Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，9 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 453 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出，运行失败原因不透明是高频问题之一。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- 近期竞品重点集中在",
+      "outputChars": 453,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK37R4-GTD",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 4,
+      "duration": "4ms",
+      "tokens": "—",
+      "time": "2026-12-20T08:00:20.992Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索定价与商业模式资料"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：企业版定价与商务政策",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 3,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 3 条论断逐句核验，3 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 180 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 定价分析\n\n**定价与商业模式**\n- 企业版按团队席位计费，标准版每人每月 68 元，专业版 128 元，包含更高额度与专属支持。\n- 年付客户可享 8 折优惠，教育与非营利机构可申请公益折扣。\n- 合同期一年起，支持私有化部署与数据不出域方案。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 180,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IWZ-GJ5",
+      "name": "帮我介绍一下你自己",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.803Z",
+      "mode": "demo",
+      "sources": 2,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索产品能力说明"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索产品能力说明",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索产品能力说明",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 2 条：Agent Studio 2.4 发布说明、客户成功模板库使用说明",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 8 条论断逐句核验，0 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 2 条 · 输出 360 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### NEXA 能为你做什么\n\n我是 **NEXA**，一个面向企业团队的 AI Agent 工作台助手。我能帮你做这些事：\n- **智能对话与任务规划**：理解目标后自主拆解步骤、调用工具并交付结构化结果（如周报、竞品分析、会议纪要）。\n- **企业知识检索（RAG）**：基于知识库做语义检索，回答带证据来源与相关度分数。\n- **多模态创作**：上传图片做视觉分析，支持语音输入与朗读。\n- **多工具协作**：连接飞书、企业微信、Notion、GitHub 等，通过工具调用完成跨系统任务。\n- **安全可控**：内置提示词注入检测、隐私脱敏与内容兜底，全过程可追溯。\n\n你可以直接用自然语言提需求，例如「分析竞品的机会和风险」「",
+      "outputChars": 360,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IWW-F60",
+      "name": "你好",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.800Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "2 步：理解目标与交付标准 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：Agent Studio 2.4 发布说明",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 5 条论断逐句核验，0 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 121 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 你好呀\n\n你好！我是 **NEXA**，很高兴为你服务。\n\n我可以直接帮你分析业务问题、生成报告、检索知识库、处理图片或规划任务。试试这样问我：\n- 「分析竞品的机会和风险」\n- 「生成本周运营周报」\n- 「客户反馈里有哪些高频问题」",
+      "outputChars": 121,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IWQ-UG6",
+      "name": "客户反馈里有哪些高频问题",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.794Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 5 条论断逐句核验，4 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 310 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与客户反馈分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出运行失败原因不透明，若过程可解释性不足会直接影响留存。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**客户反馈要点**\n- 本月反馈中频率最高的问题依次是工作流节点配置学习成本、飞书通知格式不灵活、运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 310,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IWL-Q5C",
+      "name": "生成本周运营周报",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 15,
+      "duration": "15ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.789Z",
+      "mode": "demo",
+      "sources": 2,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 15,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 2 条：项目运营指标（实时）、2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 15,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 15,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 15,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 4 条论断逐句核验，4 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 15,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 2 条 · 输出 202 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 运营数据分析\n\n**运营数据概览**\n- 周活跃团队 1,286，环比增长 12.4%。\n- 新用户激活率 61.8%，环比提升 3.2 个百分点。\n- 周留存率 74.6%，环比下降 1.1 个百分点。\n- Q4 北极星指标为周活跃团队数，核心抓手是新用户首日激活、模板复用率和团队邀请率。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 202,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IW2-TX1",
+      "name": "分析竞品的机会和风险",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1,
+      "duration": "1ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.770Z",
+      "mode": "demo",
+      "sources": 3,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 3 条：AI Agent 产品竞品追踪、客户反馈主题聚类（11 月）、企业数据安全与权限规范",
+          "status": "done"
+        },
+        {
+          "t": 0,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 9 条论断逐句核验，8 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 3 条 · 输出 462 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 3 项分析\n\n**市场风险**\n- 近期竞品重点集中在多 Agent 协作、可视化编排和企业级权限审计，功能趋同会削弱差异化优势。\n- 客户反馈指出运行失败原因不透明，若过程可解释性不足会直接影响留存。\n- 企业数据安全规范要求对外工具调用需记录发起人、Agent、参数摘要和返回状态，生产工作流发布前必须完成人工审批。\n\n**市场机会**\n- 差异机会在于低门槛中文工作流与过程可解释性，这是竞品尚未充分覆盖的方向。\n- 客户反馈中提及率最高的问题是工作流节点配置学习成本、飞书通知格式不灵活与运行失败原因不透明。\n- 正面反馈集中在知识库回答准确率和任务自动拆分能力，可作为对外传播重点。\n\n**竞品动态**\n- ",
+      "outputChars": 462,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2IVU-AKX",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 4,
+      "duration": "4ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:48.762Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索定价与商业模式资料"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：企业版定价与商务政策",
+          "status": "done"
+        },
+        {
+          "t": 3,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 3,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 4,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 3 条论断逐句核验，3 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 4,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 180 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 定价分析\n\n**定价与商业模式**\n- 企业版按团队席位计费，标准版每人每月 68 元，专业版 128 元，包含更高额度与专属支持。\n- 年付客户可享 8 折优惠，教育与非营利机构可申请公益折扣。\n- 合同期一年起，支持私有化部署与数据不出域方案。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 180,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK22HL-GGU",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:27.513Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK200G-GA7",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:24.304Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK200D-7OB",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:24.301Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK200A-7JU",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:24.298Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK2007-1F5",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 0,
+      "duration": "0ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:24.295Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVK1ZZX-080",
+      "name": "实时对话",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 2,
+      "duration": "2ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:59:24.285Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "运行诊断",
+          "消息不能为空"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 2,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "消息不能为空",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVJYBTK-M9Q",
+      "name": "生成本周运营周报，汇总活跃、激活、留存和渠道表现，并识别机会与风险",
+      "agent": "NEXA 多智能体",
+      "trigger": "真实工作流",
+      "status": "success",
+      "durationMs": 2,
+      "duration": "2ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:56:32.984Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索风险与合规要点"
+        ],
+        [
+          "读取项目指标",
+          "获取活跃、激活与留存数据"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "name": "get_project_metrics",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo · 多智能体协作",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "user → planner",
+          "detail": "拆解任务目标、约束与交付标准",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 企业知识检索 → 读取项目指标 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "planner → researcher",
+          "detail": "检索证据与读取指标 · 4 个执行步骤",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → researcher",
+          "detail": "调用工具收集可验证事实",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索风险与合规要点",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "读取项目指标",
+          "detail": "获取活跃、激活与留存数据",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：2026 Q4 增长运营手册",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "researcher → reviewer",
+          "detail": "核对证据覆盖度与风险 · 1 个来源",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → reviewer",
+          "detail": "审查计划、证据和潜在遗漏",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "review",
+          "label": "Reviewer 审查",
+          "detail": "评分 0.92 · 缺口：结论需结合具体业务数据复核",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "reviewer → writer",
+          "detail": "生成结构化交付物 · 审查分 0.92",
+          "status": "done"
+        },
+        {
+          "t": 1,
+          "event": "handoff",
+          "label": "writer → writer",
+          "detail": "按审查意见输出最终中文交付物",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，0 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "handoff",
+          "label": "writer → user",
+          "detail": "交付最终结果",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 774 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 风险与机会等 5 项分析\n\n**市场风险**\n- **配置复杂度**：竞品的多 Agent 方案学习曲线陡，若 NEXA 同步加重配置负担，会丢失易用性优势。\n- **同质化**：可视化编排与工具连接正成为行业标配，需警惕功能趋同导致差异模糊。\n- **合规门槛**：人工审批与权限审计已成采购硬指标，灰度前必须完成全链路验证，否则存在丢单风险。\n\n**市场机会**\n- NEXA 可放大“中文任务理解 + 低门槛工作流 + 全链路可观测”的组合优势，切中竞品配置复杂的痛点。\n- 优先补齐**失败原因解释**与**通知模板**能力——这两项在客户反馈中提及率最高，是直接可抓的增长点。\n- 低门槛中文编排仍是尚未被充分满足的细分需",
+      "outputChars": 774,
+      "review": {
+        "gaps": [
+          "结论需结合具体业务数据复核"
+        ],
+        "score": 0.92,
+        "passed": true
+      },
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVJYBTE-NGP",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 4,
+      "duration": "4ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:56:32.978Z",
+      "mode": "demo",
+      "sources": 1,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "检索定价与商业模式资料"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 demo · local-demo",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "3 步：理解目标与交付标准 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "检索定价与商业模式资料",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 1 条：AI Agent 产品竞品追踪",
+          "status": "done"
+        },
+        {
+          "t": 2,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 3,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 4,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 5 条论断逐句核验，0 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 4,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "演示模式 · 证据 1 条 · 输出 147 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "### 定价分析\n\n**定价与商业模式**\n- 主流竞品采用“席位 + 用量”混合计费，企业版客单价集中在中高区间。\n- NEXA 可考虑以团队为计费单元、按自动化量阶梯定价，降低试用门槛。\n\n> 以上结论来自企业知识库检索。当前为本地演示模式，配置真实模型密钥后可获得基于实时数据的完整推理。",
+      "outputChars": 147,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVJQI0G-T5O",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "success",
+      "durationMs": 1965,
+      "duration": "2.0s",
+      "tokens": "2252 tok",
+      "time": "2026-12-20T07:50:27.760Z",
+      "mode": "llm",
+      "sources": 5,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "输出安全审查",
+          "输出安全审查通过，未发现密钥、敏感信息或提示词泄露"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "output_guard",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 763,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 763,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 安全护栏 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 1140,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 1964,
+          "event": "trace",
+          "label": "输出安全审查",
+          "detail": "输出安全审查通过，未发现密钥、敏感信息或提示词泄露",
+          "status": "done"
+        },
+        {
+          "t": 1965,
+          "event": "grounding",
+          "label": "论断级证据核验",
+          "detail": "已对 14 条论断逐句核验，10 条有来源支撑",
+          "status": "done"
+        },
+        {
+          "t": 1965,
+          "event": "sources",
+          "label": "收集证据来源",
+          "detail": "命中 5 条：企业版定价与商务政策、企业版定价与商务政策、商业化定价与套餐方案",
+          "status": "done"
+        },
+        {
+          "t": 1965,
+          "event": "done",
+          "label": "执行完成",
+          "detail": "LLM 模式 · 证据 5 条 · 输出 381 字",
+          "status": "done"
+        }
+      ],
+      "outputPreview": "**企业版定价（按团队席位计费）**\n\n| 版本 | 价格 | 说明 |\n|---|---|---|\n| 标准版 | 68 元/人/月 | 基础额度 |\n| 专业版 | 128 元/人/月 | 更高额度 + 专属支持 |\n\n**商务政策**\n- 年付客户可享 **8 折**优惠\n- 教育与非营利机构可申请**公益折扣**\n- 合同期**一年起**，支持私有化部署与数据不出域方案\n\n**企业版额外能力**：SSO、审计日志、私有化部署选项；增值服务含额外知识库容量与高级视觉模型额度。SLA 承诺月度可用性 99.9%，P1 故障 15 分钟响应、2 小时恢复；开放平台默认限流 120 次/分钟，企业版可申请提升配额。\n\n注：知识库中\"",
+      "outputChars": 381,
+      "review": null,
+      "usage": {
+        "prompt_tokens": 2013,
+        "completion_tokens": 239,
+        "total_tokens": 2252,
+        "prompt_tokens_details": {
+          "cached_tokens": 768
+        },
+        "prompt_cache_hit_tokens": 768,
+        "prompt_cache_miss_tokens": 1245
+      },
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVJOO8U-SSR",
+      "name": "企业版定价是多少？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 848,
+      "duration": "848ms",
+      "tokens": "—",
+      "time": "2026-12-20T07:49:02.526Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "运行诊断",
+          "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 996 (request_id: 83761ba8-0336-48a3-b27d-2a0500f91e5e)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"in"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 996 (request_id: 83761ba8-0336-48a3-b27d-2a0500f91e5e)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"in",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 0,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 678,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 679,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 安全护栏 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 847,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 996 (request_id: 83761ba8-0336-48a3-b27d-2a0500f91e5e)\",\"type\":\"invalid_reques",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "",
+      "outputChars": 0,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    },
+    {
+      "id": "RUN-MXVJO7C9-DQD",
+      "name": "企业版定价是多少？标准版和专用版有什么区别？",
+      "agent": "NEXA Agent",
+      "trigger": "实时对话",
+      "status": "failed",
+      "durationMs": 1107,
+      "duration": "1.1s",
+      "tokens": "—",
+      "time": "2026-12-20T07:48:40.617Z",
+      "mode": "llm",
+      "sources": 0,
+      "steps": [
+        [
+          "安全护栏",
+          "未发现风险内容"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "企业知识检索",
+          "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排"
+        ],
+        [
+          "运行诊断",
+          "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 1279 (request_id: 91958476-8100-4d8e-b1be-cb3880f21c26)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"i"
+        ]
+      ],
+      "trace": [
+        {
+          "name": "safety_guard",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "search_knowledge",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done",
+          "policy": "知识库检索 · 只读 · 低风险 · 允许执行",
+          "riskLevel": "low"
+        },
+        {
+          "name": "diagnostics",
+          "label": "运行诊断",
+          "detail": "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 1279 (request_id: 91958476-8100-4d8e-b1be-cb3880f21c26)\",\"type\":\"invalid_request_error\",\"param\":null,\"code\":\"i",
+          "status": "error"
+        }
+      ],
+      "events": [
+        {
+          "t": 1,
+          "event": "meta",
+          "label": "开始执行",
+          "detail": "模式 llm · deepseek-chat",
+          "status": "running"
+        },
+        {
+          "t": 1,
+          "event": "trace",
+          "label": "安全护栏",
+          "detail": "未发现风险内容",
+          "status": "done"
+        },
+        {
+          "t": 309,
+          "event": "delta",
+          "label": "开始流式生成回答",
+          "detail": "模型已返回首个 token",
+          "status": "running"
+        },
+        {
+          "t": 771,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 771,
+          "event": "plan",
+          "label": "生成执行计划",
+          "detail": "4 步：理解目标与交付标准 → 安全护栏 → 企业知识检索 → 校验结果并生成交付物",
+          "status": "done"
+        },
+        {
+          "t": 865,
+          "event": "trace",
+          "label": "企业知识检索",
+          "detail": "RAG 检索 5 个证据块 · 余弦相似度 Top-K 重排",
+          "status": "done"
+        },
+        {
+          "t": 1106,
+          "event": "error",
+          "label": "执行错误",
+          "detail": "模型接口返回 422: {\"error\":{\"message\":\"Failed to deserialize the JSON body into the target type: messages[2]: missing field `role` at line 1 column 1279 (request_id: 91958476-8100-4d8e-b1be-cb3880f21c26)\",\"type\":\"invalid_reque",
+          "status": "error"
+        }
+      ],
+      "outputPreview": "我会先检索知识库中的产品定价与版本说明。",
+      "outputChars": 20,
+      "review": null,
+      "usage": null,
+      "origin": "server"
+    }
+  ]
+}
