@@ -140,7 +140,7 @@ def main() -> None:
             before_upload = page.locator(".doc-row").count()
             page.locator("#knowledgeFile").set_input_files(
                 {
-                    "name": "比赛演示知识.txt",
+                    "name": "演示知识.txt",
                     "mimeType": "text/plain",
                     "buffer": "NEXA Agent 知识库上传验收文件：所有回答应提供可追溯来源。".encode("utf-8"),
                 }

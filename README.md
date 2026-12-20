@@ -1,17 +1,16 @@
 # NEXA Agent Workspace
 
-> 面向传智杯 AI Web 网页开发挑战赛的 AI Agent 智能体、混合 RAG 与多智能体工作流平台
+> AI Agent 智能体、混合 RAG 与多智能体工作流平台
 
-**技术文档（PDF，25 页）**：[`docs/NEXA_Agent_Workspace_技术文档.pdf`](docs/NEXA_Agent_Workspace_技术文档.pdf)
+**技术文档（PDF，25 页）**：[`NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf`](NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf)
 
-**演示视频（MP4，6 分 41 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`docs/NEXA_Agent_Workspace_演示视频.mp4`](docs/NEXA_Agent_Workspace_演示视频.mp4)（外挂字幕 [`docs/NEXA_Agent_Workspace_演示视频.srt`](docs/NEXA_Agent_Workspace_演示视频.srt)）
+**演示视频（MP4，6 分 41 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4)
 
 ## 团队信息
 
 | 项目 | 内容 |
 | --- | --- |
 | 团队名称 | 上分只摆烂|
-| 参赛院校 | 枣庄学院 |
 | 团队成员 | 张贵泰、马勇、从荣达 |
 | 项目仓库 | <https://github.com/zhangguitai/nexa-agent> |
 | 前端技术 | React 19 + TypeScript 5.9 + Vite 8 + Zustand + lucide-react |
@@ -22,18 +21,7 @@
 
 NEXA Agent Workspace 是一个可直接运行的 AI Agent Web 应用。用户只需描述目标，Agent 即可完成任务理解、自主规划、企业知识检索、数据读取、工具调用和结果交付；所有执行过程均以可观测轨迹呈现，并支持多轮追问、停止执行与人工审核。
 
-配置模型 Key 后，Node.js 服务端调用 OpenAI 兼容的 Chat Completions 接口，**所有工具轮次均使用 `stream=true` 读取模型原生 token**；工作流画布通过 **自然语言生成节点**，并把任务提交到 Planner → Researcher → Reviewer → Writer 四角色协作流，由真实 SSE 事件驱动节点状态。回答会逐句执行**论断级证据核验**（有据/待核实、引用覆盖与词面支撑度），运行账本内置**SHA-256 审计哈希链**、**红队回归集**与**事件时间线回放**，价值页可使用账本实测数据校准 ROI。未配置 Key 或模型异常时，系统自动切换到结构一致的本地演示模式，保证评审现场稳定运行。
-
-## 国赛评分维度对照
-
-| 评分维度 | 当前落地实现 | 可现场验证入口 |
-| --- | --- | --- |
-| AI 技术深度 35% | 原生流式 Tool Calling、四角色多智能体、多查询分解 + RRF 融合 + BM25/TF-IDF/Embedding + MMR 多样性重排 RAG、38 题多策略离线评测与置信度校准、论断级证据核验、工具参数策略引擎、MCP JSON-RPC 2.0、注入/PII/输出护栏与 23 条红队回归用例、SHA-256 审计哈希链、结构化输出校验重试、图像/视频/语音融合与可选端侧视觉推理 | 智能对话、RAG 实验室、工具连接、MCP 集成、安全护栏、多模态创作台 |
-| 创新性 25% | 「一句话生成可执行工作流」、真实事件驱动画布、RAG 多策略消融与 MMR/置信度可视化、MCP 现场协议控制台、工具权限矩阵、服务端运行账本、逐事件时间线回放、账本实测 ROI 校准 | 工作流、RAG 实验室、工具连接、MCP 集成、运行记录、价值论证 |
-| 前端工程质量 10% | React 19 + TypeScript 严格模式、12 视图懒加载 + 悬停/聚焦预取、路由级 ErrorBoundary、Zustand 持久化、ESLint + Prettier + Vitest、Vite 分包、Brotli/gzip + ETag + 不可变缓存 | 源码 `src/`、`npm run check`、`dist/` 构建产物 |
-| 实用性 10% | 真实文档导入/删除并持久化重建索引、真实多智能体工作流执行、任务看板、服务端运行账本与实测 ROI 校准、ROI 报告导出、未配置 Key 可降级演示 | 知识库、工作流运行、任务中心、运行记录、价值论证 |
-| 用户体验 10% | 流式输出与真实取消、计划/工具/交接/来源分层展示、可展开的逐句证据核验、检索置信度与拒答提示、运行回放播放器、全局命令中心、三主题、移动端适配、跳过导航与键盘焦点态 | 智能对话、RAG 实验室、运行记录、命令中心、主题切换、390px 移动端 |
-| 社会价值与商业潜力 10% | 高对比度主题、隐私本地化、PII 脱敏、可验证的审计哈希链与红队回归、用户数据可导出/可删除、教育/中小企业普惠场景、三层商业模式、透明 ROI 测算与报告导出 | 价值论证、安全护栏、知识库 |
+配置模型 Key 后，Node.js 服务端调用 OpenAI 兼容的 Chat Completions 接口，**所有工具轮次均使用 `stream=true` 读取模型原生 token**；工作流画布通过 **自然语言生成节点**，并把任务提交到 Planner → Researcher → Reviewer → Writer 四角色协作流，由真实 SSE 事件驱动节点状态。回答会逐句执行**论断级证据核验**（有据/待核实、引用覆盖与词面支撑度），运行账本内置**SHA-256 审计哈希链**、**红队回归集**与**事件时间线回放**，价值页可使用账本实测数据校准 ROI。未配置 Key 或模型异常时，系统自动切换到结构一致的本地演示模式，保证离线或模型不可用时的稳定运行。
 
 ## 核心功能
 
@@ -44,10 +32,10 @@ NEXA Agent Workspace 是一个可直接运行的 AI Agent Web 应用。用户只
 - **混合 RAG 实验室**：20 篇内置文档、35 个索引块；复合问题自动拆分并并行召回，以 RRF 融合结果；支持 BM25 / TF-IDF / Hybrid / MMR / 可选 Embedding 现场消融对比；38 道标注题实时评测 Hit@5、Hit@3、MRR@5、Recall@5、nDCG@5、拒答准确率与文档多样性，并输出高/中/低置信度与拒答建议。
 - **知识库与数据权利**：支持上传或粘贴 Markdown / TXT / CSV / JSON 文本，调用 `/api/knowledge/ingest` 实时重建索引并持久化到 `data/user-knowledge.json`；用户文档可单项删除（同步重建 RAG 索引与 MCP 知识快照），并可通过 `/api/privacy/export` 导出个人数据、任务、审批、运行与审计记录（不含 API Key）。
 - **MCP 集成**：JSON-RPC 2.0 端点实现 `initialize / tools/list / tools/call / resources/list / resources/read / prompts/list / prompts/get`，7 个策略化工具可现场调用；所有工具调用共享同一服务端 Schema 校验与审批策略层。
-- **安全护栏**：提示词注入检测、PII 脱敏、输出密钥/提示词泄露扫描、工具白名单、Schema 参数校验、风险分级与人工审批矩阵、最多 4 轮工具循环、安全拦截与审计轨迹；新增**审计哈希链**（每条审计记录记录前序哈希与自身 SHA-256，可现场重算校验完整性）与**红队自动化回归**（23 条用例覆盖注入、PII、输出泄漏与正常请求四类，实时统计通过率与分类明细）。
+- **安全护栏**：提示词注入检测、PII 脱敏、输出密钥/提示词泄露扫描、工具白名单、Schema 参数校验、风险分级与人工审批矩阵、最多 4 轮工具循环、安全拦截与审计轨迹；**审计哈希链**（每条审计记录记录前序哈希与自身 SHA-256，可重算校验完整性）与**红队自动化回归**（23 条用例覆盖注入、PII、输出泄漏与正常请求四类，实时统计通过率与分类明细）。
 - **多模态创作台**：Canvas 真实像素特征提取、视觉模型或本地像素分析三路径标注、可选**端侧模型识别**（浏览器内按需加载 Transformers.js 推理，图片不上传）、视频抽帧逐帧分析、语音合成。
 - **任务中心 / 运行记录**：任务四阶段看板、人工审核推进；对话与工作流每次执行自动写入服务端运行账本（耗时、模式、证据数、轨迹、审查结果、关键事件），页面合并本地历史，支持刷新、展开轨迹、**事件时间线回放**（播放/暂停、上一步/下一步、1x/2x/4x 速度、进度拖动与最终输出预览）与 JSON 导出。
-- **价值论证**：可调 ROI 测算器、公开假设口径、商业模式、ROI Markdown 报告导出与可复核能力证据入口；新增**账本实测校准**面板，直接读取运行账本的真实执行次数、平均耗时、工具调用/证据引用与可回放记录数，并按人工处理基线折算累计节省工时。
+- **价值论证**：可调 ROI 测算器、公开假设口径、商业模式、ROI Markdown 报告导出与可复核能力证据入口；提供**账本实测校准**面板，直接读取运行账本的真实执行次数、平均耗时、工具调用/证据引用与可回放记录数，并按人工处理基线折算累计节省工时。
 - **三套主题与无障碍**：浅色 / 深色 / 高对比主题；跳过导航链接、语义化标签、可见焦点态与 `prefers-reduced-motion` 适配。
 - **性能优化**：Vite 按视图拆包与导航预取、内容哈希资源长缓存、Brotli / gzip 压缩、ETag 条件请求（304）。
 
@@ -238,19 +226,18 @@ Dockerfile 采用多阶段构建：第一阶段 `npm ci && npm run build`，运�
 - 模型请求默认 35 / 45 秒超时，429 / 5xx / 网络错误自动重试一次；客户端中止对话或工作流时向上游传递 `AbortSignal`。
 - 用户文档删除后同步重建 RAG 索引并刷新 MCP stdio 知识快照；隐私导出默认排除 API Key。
 
-## 已完成的验证
+## 测试与验证结果
 
-- `npm run check` 全绿：ESLint、Prettier、前后端 TypeScript/checkJs、14 项后端测试、16 项前端测试、Vite 生产构建、服务端语法检查
-- API 烟测全绿：复合查询分解、策略消融、38 题评测、工具策略拒绝、知识导入/导出/删除、SSE 运行账本写入与清理
-- 可信治理新增验证：`/api/verify` 返回逐句论断支撑与待核实项（如 2/3 有据）；`/api/audit/verify` 校验审计哈希链通过；`/api/safety/redteam` 23/23 通过率 100%；`/api/roi/measured` 聚合账本运行次数、平均耗时与节省工时；演示模式下定价/竞品/周报/客户反馈等业务问答论断核验为 `strong`（100% 覆盖），问候与自我介绍不附核验
-- 真实模型流式回归：DeepSeek 流式 Tool Calling 修复 `messages[].role` 后全链路跑通，SSE 事件依次包含 `meta / trace / plan / delta / grounding / sources / done`，运行账本与审计链同步写入
-- `python tests/visual_check.py` 全绿：真实 Edge / Chromium 端到端，覆盖全部 12 视图、流式对话、协作编排、NL2Workflow、知识导入、MCP 协议、主题与移动端无横向溢出
-- RAG 离线评测（本地 BM25 + TF-IDF + MMR）：38/38 命中，Hit@5 = 100%，MRR@5 = 1.00，nDCG@5 = 1.00，拒答准确率 100%；MMR 将 Top-5 独立文档率从 73.7% 提升到 77.1%
-- 策略消融：同一问题可现场比较 BM25-only、TF-IDF-only、Hybrid、Hybrid + MMR 与可选 Embedding，返回 Top1、耗时、独立文档数与置信度
-- Vite 生产构建：CSS gzip 约 24.3KB，入口 JS gzip 约 14.0KB，公共 vendor gzip 约 78.0KB，12 个视图按需拆包
-- **演示视频**：`docs/NEXA_Agent_Workspace_演示视频.mp4`（1920×1080 / H.264 + AAC / 30fps / 6 分 41 秒 / 63MB），12 个分镜全部来自真实浏览器操作（演示模式 + 逐字流式节奏），含片头片尾、章节标签、普通话旁白（edge-tts）与按逐词时间戳对齐的内嵌字幕；已抽帧核验界面、字幕与音轨电平（平均 -22.6 dB）
+- **自动化检查**：`npm run check` 覆盖 ESLint、Prettier、前后端 TypeScript 检查、后端 14 项测试、前端 16 项测试、Vite 生产构建与服务端语法检查。
+- **接口验证**：覆盖复合查询分解、策略消融、38 题评测、工具策略拒绝、知识导入/导出/删除、SSE 运行账本写入与清理。
+- **可信治理接口**：`/api/verify` 返回逐句论断支撑与待核实项；`/api/audit/verify` 校验审计哈希链完整性；`/api/safety/redteam` 红队用例 23/23 通过；`/api/roi/measured` 聚合账本运行次数、平均耗时、工具调用/证据引用与节省工时。
+- **端到端验收**：`python tests/visual_check.py` 通过真实 Edge / Chromium 覆盖全部 12 个视图、流式对话、协作编排、自然语言工作流、知识导入、MCP 协议、三主题与 390px 移动端。
+- **RAG 离线评测**（本地 BM25 + TF-IDF + MMR）：38/38 命中，Hit@5 = 100%，MRR@5 = 1.00，nDCG@5 = 1.00，拒答准确率 100%；MMR 将 Top-5 独立文档率从 73.7% 提升到 77.1%。
+- **策略消融**：同一问题可比较 BM25-only、TF-IDF-only、Hybrid、Hybrid + MMR 与可选 Embedding，返回 Top1、耗时、独立文档数与置信度。
+- **生产构建**：CSS gzip 约 24.3KB，入口 JS gzip 约 14.0KB，公共 vendor gzip 约 78.0KB，12 个视图按需拆包。
+- **演示视频**：`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`（1920×1080 / H.264 + AAC / 30fps / 6 分 41 秒），包含片头片尾、章节标签、普通话旁白与内嵌字幕。
 
-## 仍需补强的边界
+## 技术边界说明
 
 - 真实模型、Embedding、视觉模型能力依赖所配置的外部 API 可用性；本地演示模式保证稳定运行。
 - 本地多模态默认基于 Canvas 像素统计的启发式分类，不等价于通用视觉理解；配置视觉模型后走真实模型推理，也可在浏览器内按需加载 Transformers.js 端侧模型（需网络访问 CDN，首次加载有模型下载耗时）。
@@ -259,7 +246,7 @@ Dockerfile 采用多阶段构建：第一阶段 `npm ci && npm run build`，运�
 - 论断核验基于词面覆盖与引用加权，属于轻量可解释校验，不等价于事实核查模型；审计哈希链用于演示防篡改校验，尚未接入外部可信时间戳或不可变存储。
 - 项目仍为单用户本地工作台，尚未实现真实登录鉴权、多租户、计费与外部数据库；当前数据权利闭环覆盖本地用户文档与运行记录的导出/删除，后续可接入企业 SSO、知识库数据源与审计中心。
 
-## 答辩建议演示链路
+## 功能演示路线
 
 1. **智能对话**：发送复合任务，观察真实 SSE 事件（plan / trace / sources / grounding / delta / done）、逐句证据核验与安全审查；完成后到「运行记录」确认服务端账本新增记录。
 2. **协作编排**：打开「协作编排」开关，展示四角色 handoff、Researcher 补检索与 Reviewer 审查闭环，以及最终交付物的论断核验。

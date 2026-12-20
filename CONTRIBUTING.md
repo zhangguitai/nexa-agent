@@ -60,4 +60,4 @@ python tests/visual_check.py
 
 ## 发布检查
 
-发布前确认仓库为 Public 或已向评审方提供只读访问权限，并检查 README、Git 历史、`.env.example`、依赖清单与 `dist/` 构建产物。
+发布前确认仓库可见性符合预期，并检查 README、Git 历史、`.env.example`、依赖清单与 `dist/` 构建产物。

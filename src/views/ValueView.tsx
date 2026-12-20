@@ -190,7 +190,7 @@ export function ValueView({ onNavigate }: { onNavigate: (view: ViewId) => void }
         </div>
         <p className="measured-copy">
           不用假设代替证据：以下指标直接聚合服务端运行账本的真实记录（运行次数、耗时、工具调用、证据量、可回放记录与审计条数）。
-          人工处理基线为可调假设，单独列示，便于评审区分「实测」与「估算」。
+          人工处理基线为可调假设，单独列示，便于区分「实测」与「估算」。
         </p>
         {measured ? (
           <>

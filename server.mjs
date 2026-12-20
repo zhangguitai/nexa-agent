@@ -73,7 +73,7 @@ const CONFIG = {
   embeddingModel: process.env.LLM_EMBEDDING_MODEL || "",
 };
 
-// 运行时配置：允许在答辩现场填入真实密钥即时切换模型，密钥仅存服务端内存、不落盘、不回传前端。
+// 运行时配置：支持在页面中填入密钥即时切换模型，密钥仅存服务端内存、不落盘、不回传前端。
 function modelConfigView() {
   return {
     configured: Boolean(CONFIG.apiKey),
