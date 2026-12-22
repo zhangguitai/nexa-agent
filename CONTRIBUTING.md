@@ -10,19 +10,22 @@
 
 ## 代码组织
 
-| 位置                    | 职责                                                             |
-| ----------------------- | ---------------------------------------------------------------- |
-| `server.mjs`            | 静态托管、模型代理、工具循环、RAG、MCP、知识库与 SSE             |
-| `lib/ai-core.mjs`       | 分词、分块、BM25/TF-IDF/Embedding 混合检索、安全护栏、MCP 注册表 |
-| `lib/demo-reply.mjs`    | 意图驱动的演示回复引擎                                           |
-| `src/App.tsx`           | 哈希路由、视图懒加载、健康检查                                   |
-| `src/components/`       | AppShell、命令中心、模型配置、Markdown、指标卡等组件             |
-| `src/views/`            | 12 个业务视图                                                    |
-| `src/store/`            | Zustand 持久化状态与 Toast                                       |
-| `src/lib/`              | SSE、工作流映射、证据支撑度、ROI、Canvas 像素工具                |
-| `src/services/api.ts`   | 类型化 API 服务层                                                |
-| `tests/core.test.mjs`   | 后端 AI 内核单元测试                                             |
-| `tests/visual_check.py` | Playwright 浏览器端到端验收                                      |
+| 位置                     | 职责                                                                         |
+| ------------------------ | ---------------------------------------------------------------------------- |
+| `server.mjs`             | 静态托管、模型代理、工具循环、RAG、MCP、证据包、知识库与 SSE                 |
+| `lib/ai-core.mjs`        | 分词、分块、BM25/TF-IDF/本地向量混合检索、核验、冲突检测、流式护栏与安全护栏 |
+| `lib/knowledge-base.mjs` | 内置知识文档与分层 RAG 评测集                                                |
+| `lib/evidence.mjs`       | 规范化 JSON、证据包 SHA-256 封存与校验                                       |
+| `lib/url-safety.mjs`     | 网页导入 URL 安全校验与 HTML 正文抽取                                        |
+| `lib/demo-reply.mjs`     | 意图驱动的演示回复引擎                                                       |
+| `src/App.tsx`            | 哈希路由、视图懒加载、健康检查                                               |
+| `src/components/`        | AppShell、命令中心、模型配置、Markdown、指标卡等组件                         |
+| `src/views/`             | 12 个业务视图                                                                |
+| `src/store/`             | Zustand 持久化状态与 Toast                                                   |
+| `src/lib/`               | SSE、工作流映射、证据支撑度、ROI、Canvas 像素工具                            |
+| `src/services/api.ts`    | 类型化 API 服务层                                                            |
+| `tests/core.test.mjs`    | 后端 AI 内核单元测试                                                         |
+| `tests/visual_check.py`  | Playwright 浏览器端到端验收                                                  |
 
 ## 编码约定
 
@@ -40,7 +43,7 @@
 npm run check
 ```
 
-该命令依次执行 ESLint、Prettier、TypeScript 严格检查、8 项后端测试、16 项前端测试、Vite 生产构建与服务端语法检查。
+该命令依次执行 ESLint、Prettier、TypeScript 严格检查、21 项后端测试、18 项前端测试、Vite 生产构建与服务端语法检查。
 
 涉及界面交互时，再运行：
 
