@@ -33,4 +33,4 @@ jobs:
           sleep 2
           curl --fail -s http://127.0.0.1:4173/ | grep -q 'id="root"'
           curl --fail http://127.0.0.1:4173/api/health
-          curl --fail -s http://127.0.0.1:4173/api/rag/evaluate | grep -q '"queries":15'
+          curl --fail -s http://127.0.0.1:4173/api/rag/evaluate | grep -q '"queries":65'
