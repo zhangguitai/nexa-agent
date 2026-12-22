@@ -1,5 +1,11 @@
 import { useCallback, useEffect, useMemo, useState, type ChangeEvent } from "react";
-import { deleteKnowledge, exportUserData, ingestKnowledge, listKnowledge } from "../services/api";
+import {
+  deleteKnowledge,
+  exportUserData,
+  ingestKnowledge,
+  ingestKnowledgeUrl,
+  listKnowledge,
+} from "../services/api";
 import { useToastStore } from "../store/useToastStore";
 import type { KnowledgeDoc } from "../types";
 import { Icon } from "../components/Icon";
@@ -31,6 +37,8 @@ export function KnowledgeView() {
   const [exporting, setExporting] = useState(false);
   const [deleting, setDeleting] = useState(false);
   const [confirmDeleteId, setConfirmDeleteId] = useState("");
+  const [sourceUrl, setSourceUrl] = useState("");
+  const [urlImporting, setUrlImporting] = useState(false);
 
   const refresh = useCallback(async () => {
     setLoading(true);
@@ -115,6 +123,32 @@ export function KnowledgeView() {
       pushToast("导入失败", error instanceof Error ? error.message : "未知错误", "warning");
     } finally {
       setImporting(false);
+    }
+  };
+
+  const submitUrlImport = async () => {
+    const url = sourceUrl.trim();
+    if (!url) {
+      pushToast("请输入网页链接", "仅支持公网 http / https 地址", "warning");
+      return;
+    }
+    setUrlImporting(true);
+    try {
+      const result = await ingestKnowledgeUrl(url);
+      await refresh();
+      setSelectedId(result.document.id);
+      setSourceUrl("");
+      pushToast(
+        result.duplicate ? "网页内容已存在" : "网页导入成功",
+        result.duplicate
+          ? "相同标题与正文已存在，未重复写入"
+          : `已抽取《${result.document.title}》正文 · ${result.documentsCount} 篇 / ${result.chunks} 个分块`,
+        result.duplicate ? "neutral" : "success",
+      );
+    } catch (error) {
+      pushToast("网页导入失败", error instanceof Error ? error.message : "未知错误", "warning");
+    } finally {
+      setUrlImporting(false);
     }
   };
 
@@ -224,7 +258,7 @@ export function KnowledgeView() {
             <small>检索模式</small>
             <strong>RRF + MMR</strong>
           </span>
-          <em>可接入 Embedding</em>
+          <em>本地向量 + 可接入 Embedding</em>
         </div>
         <div>
           <span className="knowledge-stat-icon coral">
@@ -232,9 +266,9 @@ export function KnowledgeView() {
           </span>
           <span>
             <small>离线评测</small>
-            <strong>38 题</strong>
+            <strong>65 题</strong>
           </span>
-          <em>含 3 个拒答负样本</em>
+          <em>四类分层 · 含 7 个拒答负样本</em>
         </div>
       </div>
 
@@ -320,9 +354,29 @@ export function KnowledgeView() {
               <StatusBadge label="实时重建索引" tone="ready" />
             </div>
             <p className="import-note">
-              支持粘贴文本或上传 Markdown / TXT / CSV / JSON 文本文件；导入后会写入服务端用户知识库并立即重建
-              RAG 索引。
+              支持粘贴文本、上传 Markdown / TXT / CSV / JSON
+              文本文件，或粘贴公网网页链接自动抽取正文；导入后会写入服务端用户知识库并立即重建 RAG 索引。
             </p>
+            <div className="url-import-row">
+              <label className="config-field">
+                <span>从网页链接导入（自动拒绝内网与保留地址）</span>
+                <input
+                  type="url"
+                  value={sourceUrl}
+                  onChange={(event) => setSourceUrl(event.target.value)}
+                  placeholder="https://example.com/industry-guide"
+                />
+              </label>
+              <button
+                className="secondary-button"
+                type="button"
+                disabled={urlImporting}
+                onClick={() => void submitUrlImport()}
+              >
+                <Icon name={urlImporting ? "loader-circle" : "globe"} size={15} />
+                {urlImporting ? "抓取正文中…" : "抓取并导入"}
+              </button>
+            </div>
             <div className="import-grid">
               <label className="config-field">
                 <span>文档标题</span>

@@ -33,7 +33,7 @@ const STAT_CARDS: Array<{
   {
     label: "知识库文档",
     valueKey: "ragDocuments",
-    fallback: 20,
+    fallback: 26,
     hint: "支持用户文档导入",
     icon: "book-open",
     tone: "coral" as const,
@@ -42,8 +42,8 @@ const STAT_CARDS: Array<{
   {
     label: "索引分块",
     valueKey: "ragChunks",
-    fallback: 35,
-    hint: "BM25 + TF-IDF 混合",
+    fallback: 47,
+    hint: "BM25 + TF-IDF + 本地向量",
     icon: "layers",
     tone: "blue" as const,
     chart: "M2 22 C9 21, 11 17, 17 18 S25 15, 31 16 S40 11, 47 12 S51 7, 54 8",
@@ -51,7 +51,7 @@ const STAT_CARDS: Array<{
   {
     label: "MCP 可执行工具",
     valueKey: "mcpTools",
-    fallback: 7,
+    fallback: 11,
     hint: "JSON-RPC 2.0",
     icon: "webhook",
     tone: "violet" as const,
@@ -70,7 +70,7 @@ const VALUE_CARDS = [
     icon: "layers",
     tone: "blue",
     title: "技术方案创新",
-    text: "BM25 + TF-IDF + Embedding 混合检索、证据支撑度检查与可审计 MCP 工具调用。",
+    text: "BM25 + TF-IDF + 本地向量混合检索、数值冲突检测、证据支撑度核验、流式输出护栏与可验证证据包封存。",
   },
   {
     icon: "git-branch",

@@ -9,6 +9,7 @@ import type {
   AgentReview,
   ChatMessage,
   Conversation,
+  EvidenceBundle,
   GroundingReport,
   HandoffTrace,
   RunRecord,
@@ -17,6 +18,7 @@ import type {
   SourceRef,
   ToolTrace,
 } from "../types";
+import { EvidencePack } from "../components/EvidencePack";
 import { Icon } from "../components/Icon";
 import { Markdown } from "../components/Markdown";
 import { StatusBadge } from "../components/StatusBadge";
@@ -39,6 +41,7 @@ interface ActiveRun {
   researchNote?: string;
   safety?: { blocked: boolean; risks: SafetyRisk[] };
   grounding?: GroundingReport | null;
+  evidence?: EvidenceBundle | null;
   mode: RuntimeMode;
   error: string;
   startedAt: number;
@@ -304,8 +307,24 @@ function MessageCard({
                 {grounding.note ? <p className="grounding-note">{grounding.note}</p> : null}
               </details>
             ) : null}
+            {grounding.evidenceContribution?.length && grounding.evidenceContribution[0].marginal > 0 ? (
+              <p className="grounding-marginal">
+                <Icon name="fingerprint" size={13} /> 关键证据：来源 [
+                {grounding.evidenceContribution[0].sourceIndex}]{" "}
+                {grounding.evidenceContribution[0].title || "检索证据"} · 边际贡献 +
+                {Math.round(grounding.evidenceContribution[0].marginal * 100)}%（留一法）
+              </p>
+            ) : null}
+            {grounding.numericMismatches?.length ? (
+              <p className="grounding-marginal warn">
+                <Icon name="triangle-alert" size={13} /> 数字未在来源中核实：
+                {grounding.numericMismatches[0].slice(0, 42)}
+              </p>
+            ) : null}
           </div>
         ) : null}
+
+        {message.evidence ? <EvidencePack bundle={message.evidence} compact /> : null}
 
         <div className="message-actions">
           <button className="icon-button tiny" type="button" title="复制回答" onClick={() => onCopy(message)}>
@@ -510,6 +529,7 @@ export function ChatView({ queuedPrompt, onPromptConsumed }: ChatViewProps) {
         sources: [],
         handoffs: [],
         grounding: null,
+        evidence: null,
         mode: "demo",
         error: "",
         startedAt: performance.now(),
@@ -560,6 +580,9 @@ export function ChatView({ queuedPrompt, onPromptConsumed }: ChatViewProps) {
         } else if (event === "grounding") {
           run.grounding = data as GroundingReport;
           patchMessage(run.conversationId, run.messageId, { grounding: run.grounding });
+        } else if (event === "evidence") {
+          run.evidence = data as EvidenceBundle;
+          patchMessage(run.conversationId, run.messageId, { evidence: run.evidence });
         } else if (event === "error") {
           run.error = String(data?.message || "流式输出出错");
         } else if (event === "done") {
@@ -582,6 +605,7 @@ export function ChatView({ queuedPrompt, onPromptConsumed }: ChatViewProps) {
             handoffs: run.handoffs,
             review: run.review,
             researchNote: run.researchNote,
+            evidence: run.evidence ?? undefined,
             ...(run.grounding ? { grounding: run.grounding } : {}),
           });
         }

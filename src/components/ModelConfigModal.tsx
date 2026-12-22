@@ -218,7 +218,7 @@ export function ModelConfigModal({ open, onClose, onSaved }: ModelConfigModalPro
               type="text"
               value={embeddingModel}
               onChange={(event) => setEmbeddingModel(event.target.value)}
-              placeholder="留空则使用本地 BM25 + TF-IDF 混合检索"
+              placeholder="留空则使用本地 BM25 + TF-IDF + 192 维字符向量混合检索"
             />
           </label>
           <label className="config-field">

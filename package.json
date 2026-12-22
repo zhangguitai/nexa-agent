@@ -16,7 +16,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.backend.json --noEmit",
     "test": "vitest run",
     "test:backend": "node --test tests/core.test.mjs",
-    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:backend && npm run test && npm run build && node --check server.mjs && node --check lib/ai-core.mjs && node --check lib/demo-reply.mjs && node --check lib/tool-policy.mjs && node --check lib/mcp-client.mjs && node --check lib/mcp-stdio-server.mjs"
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:backend && npm run test && npm run build && node --check server.mjs && node --check lib/ai-core.mjs && node --check lib/knowledge-base.mjs && node --check lib/evidence.mjs && node --check lib/url-safety.mjs && node --check lib/demo-reply.mjs && node --check lib/tool-policy.mjs && node --check lib/mcp-client.mjs && node --check lib/mcp-stdio-server.mjs"
   },
   "engines": {
     "node": ">=20.19.0"

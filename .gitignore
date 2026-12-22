@@ -13,3 +13,9 @@ screenshots/
 legacy/
 
 dist/
+
+# 运行时数据（启动时自动生成）
+data/runtime-state.json
+data/user-knowledge.json
+data/mcp-knowledge.json
+.workbuddy/

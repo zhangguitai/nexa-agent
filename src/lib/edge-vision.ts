@@ -19,9 +19,22 @@ interface TransformersModule {
   env?: { allowLocalModels?: boolean; useBrowserCache?: boolean };
 }
 
-let classifierPromise: Promise<Classifier> | null = null;
+interface ClassifierBundle {
+  classifier: Classifier;
+  runtime: "WebGPU" | "WASM";
+}
 
-async function loadClassifier(): Promise<Classifier> {
+let classifierPromise: Promise<ClassifierBundle> | null = null;
+
+function hasWebGPU(): boolean {
+  return (
+    typeof navigator !== "undefined" &&
+    "gpu" in navigator &&
+    Boolean((navigator as Navigator & { gpu?: unknown }).gpu)
+  );
+}
+
+async function loadClassifier(): Promise<ClassifierBundle> {
   if (!classifierPromise) {
     classifierPromise = (async () => {
       const module = (await import(/* @vite-ignore */ TRANSFORMERS_CDN)) as TransformersModule;
@@ -29,7 +42,23 @@ async function loadClassifier(): Promise<Classifier> {
         module.env.allowLocalModels = false;
         module.env.useBrowserCache = true;
       }
-      return module.pipeline("image-classification", MODEL_ID);
+      // 优先使用 WebGPU 量化推理；设备或驱动不支持时回退 WASM，保证端侧能力可用。
+      if (hasWebGPU()) {
+        try {
+          const classifier = await module.pipeline("image-classification", MODEL_ID, {
+            device: "webgpu",
+            dtype: "q8",
+          });
+          return { classifier, runtime: "WebGPU" as const };
+        } catch {
+          // Fall through to WASM.
+        }
+      }
+      const classifier = await module.pipeline("image-classification", MODEL_ID, {
+        device: "wasm",
+        dtype: "q8",
+      });
+      return { classifier, runtime: "WASM" as const };
     })();
   }
   return classifierPromise;
@@ -41,8 +70,8 @@ export async function classifyImageEdge(dataUrl: string): Promise<EdgeVisionResu
     window.setTimeout(() => reject(new Error("端侧模型加载超时")), 25_000);
   });
   try {
-    const classifier = await Promise.race([loadClassifier(), timeout]);
-    const raw = await Promise.race([classifier(dataUrl, { topk: 5 }), timeout]);
+    const bundle = await Promise.race([loadClassifier(), timeout]);
+    const raw = await Promise.race([bundle.classifier(dataUrl, { topk: 5 }), timeout]);
     const labels = (Array.isArray(raw) ? raw : [])
       .map((item) => ({
         label: String(item?.label || "").trim(),
@@ -52,14 +81,13 @@ export async function classifyImageEdge(dataUrl: string): Promise<EdgeVisionResu
       .sort((a, b) => b.score - a.score)
       .slice(0, 5);
     if (!labels.length) throw new Error("端侧模型未返回有效标签");
-    const runtime = "webgpu" in navigator ? "WebGPU/WASM" : "WASM";
     return {
       label: labels[0].label,
       score: labels[0].score,
       labels,
       model: MODEL_ID,
       latencyMs: Math.round(performance.now() - started),
-      runtime,
+      runtime: bundle.runtime,
     };
   } catch (error) {
     classifierPromise = null;

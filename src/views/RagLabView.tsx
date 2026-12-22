@@ -126,7 +126,7 @@ export function RagLabView() {
               onChange={(event) => setQuery(event.target.value)}
             />
             <div className="rag-query-actions">
-              <span className="rag-hint">支持 BM25、TF-IDF 与可选 Embedding 融合检索</span>
+              <span className="rag-hint">支持 BM25、TF-IDF、本地字符向量与可选 Embedding 融合检索</span>
               <button
                 className={"primary-button" + (loading ? " is-loading" : "")}
                 type="button"
@@ -154,18 +154,18 @@ export function RagLabView() {
               <h2>索引概览</h2>
             </div>
             <StatusBadge
-              label={evalData?.embeddingActive ? "Embedding 融合" : "本地混合检索"}
+              label={evalData?.embeddingActive ? "Embedding 融合" : "本地向量混合"}
               tone={evalData?.embeddingActive ? "ready" : "running"}
             />
           </div>
           <div className="rag-index-stats">
             <span>
               <small>文档数</small>
-              <strong>{evalData?.documentCount ?? health?.ragDocuments ?? 20}</strong>
+              <strong>{evalData?.documentCount ?? health?.ragDocuments ?? 26}</strong>
             </span>
             <span>
               <small>文本块</small>
-              <strong>{result?.indexChunks ?? evalData?.chunkCount ?? health?.ragChunks ?? 35}</strong>
+              <strong>{result?.indexChunks ?? evalData?.chunkCount ?? health?.ragChunks ?? 47}</strong>
             </span>
             <span>
               <small>评测问题</small>
@@ -173,7 +173,7 @@ export function RagLabView() {
             </span>
             <span>
               <small>检索引擎</small>
-              <strong>{evalData?.embeddingActive ? "Embedding+BM25" : "BM25+TF-IDF"}</strong>
+              <strong>{evalData?.embeddingActive ? "Embedding+混合" : "BM25+TFIDF+本地向量"}</strong>
             </span>
           </div>
           <div className="rag-pipeline">
@@ -194,8 +194,8 @@ export function RagLabView() {
             </span>
           </div>
           <p className="rag-index-note">
-            默认使用本地 BM25 + TF-IDF 混合检索，零外部依赖可离线复现；配置 Embedding
-            模型后自动融合语义向量，失败时回退本地引擎。
+            默认使用本地 BM25 + TF-IDF + 192 维字符 n-gram 向量混合检索，零外部依赖可离线复现；配置 Embedding
+            模型后自动融合语义向量，失败时回退本地引擎。检索结果同时执行跨文档数值口径冲突检测。
           </p>
         </section>
       </div>
@@ -311,6 +311,18 @@ export function RagLabView() {
                 ))}
               </div>
             ) : null}
+            {evalData.categories && Object.keys(evalData.categories).length ? (
+              <div className="rag-category-row">
+                {Object.entries(evalData.categories).map(([key, category]) => (
+                  <span className={"rag-category-chip " + key} key={key}>
+                    <b>{category.label}</b> {category.queries} 题 ·{" "}
+                    {key === "unanswerable"
+                      ? `拒答 ${Math.round(category.abstentionRate * 100)}%`
+                      : `Hit@5 ${Math.round(category.hitRate * 100)}%`}
+                  </span>
+                ))}
+              </div>
+            ) : null}
             <div className="rag-eval-table-wrap">
               <table className="rag-eval-table">
                 <thead>
@@ -351,7 +363,8 @@ export function RagLabView() {
             </div>
             <p className="rag-index-note">
               {evalData.queries} 道评测题由 {evalData.answerableQueries ?? 0} 个可回答业务问题和{" "}
-              {evalData.unanswerableQueries ?? 0} 个应拒答负样本组成；Hit@5 / nDCG
+              {evalData.unanswerableQueries ?? 0}{" "}
+              个应拒答负样本组成，覆盖单跳事实、多文档综合、同义改写与应拒答四类； Hit@5 / nDCG
               在可回答题上计算，拒答准确率单独统计。
             </p>
           </>
@@ -424,6 +437,34 @@ export function RagLabView() {
             ))}
           </div>
         ) : null}
+        {result?.conflicts?.length ? (
+          <div className="rag-conflict-box" role="status">
+            <div className="rag-conflict-head">
+              <Icon name="triangle-alert" size={16} />
+              <strong>疑似知识口径冲突（{result.conflicts.length}）</strong>
+              <span>检查 {result.conflictSummary?.checkedChunks ?? "—"} 个证据块 · 需人工确认版本或口径</span>
+            </div>
+            {result.conflicts.map((conflict, index) => (
+              <div className="rag-conflict-item" key={conflict.metric + index}>
+                <span className="rag-conflict-metric">
+                  {conflict.metric} · 单位 {conflict.unit}
+                </span>
+                <div className="rag-conflict-values">
+                  {conflict.values.map((item) => (
+                    <span key={item.docId + item.value}>
+                      <b>
+                        {item.value}
+                        {conflict.unit}
+                      </b>
+                      <small>{item.title}</small>
+                    </span>
+                  ))}
+                </div>
+                <p>{conflict.note}</p>
+              </div>
+            ))}
+          </div>
+        ) : null}
         {result?.retrieved?.length ? (
           <div className="rag-results">
             {result.retrieved.map((item) => (
@@ -443,6 +484,7 @@ export function RagLabView() {
                 <div className="rag-result-meta">
                   <span>BM25 {item.bm25}</span>
                   <span>TF-IDF {item.similarity}</span>
+                  {item.localSimilarity !== undefined ? <span>本地向量 {item.localSimilarity}</span> : null}
                   {item.embeddingSimilarity !== undefined ? (
                     <span>Embedding {item.embeddingSimilarity}</span>
                   ) : null}
@@ -467,29 +509,29 @@ export function RagLabView() {
       <div className="value-metric-strip">
         <MetricCard
           label="Embedding 状态"
-          value={evalData?.embeddingActive ? "已启用" : "本地兜底"}
-          hint={evalData?.embeddingModel || "BM25 + TF-IDF"}
+          value={evalData?.embeddingActive ? "已启用" : "本地向量"}
+          hint={evalData?.embeddingModel || "BM25 + TF-IDF + 192 维字符向量"}
           icon="layers"
           tone="blue"
         />
         <MetricCard
           label="索引文档"
-          value={evalData?.documentCount ?? 20}
-          hint="支持导入用户文档"
+          value={evalData?.documentCount ?? 26}
+          hint="支持网页链接与文件导入用户文档"
           icon="book-open"
           tone="mint"
         />
         <MetricCard
           label="评测题数"
-          value={evalData?.queries ?? 38}
+          value={evalData?.queries ?? 65}
           hint={`Hit@5 ${Math.round((evalData?.metrics.hitRate ?? 0) * 100)}% · 拒答 ${Math.round((evalData?.metrics.abstentionRate ?? 0) * 100)}%`}
           icon="target"
           tone="violet"
         />
         <MetricCard
           label="检索模式"
-          value={evalData?.embeddingActive ? "混合语义" : "混合词法"}
-          hint={result?.mmrApplied ? "MMR 多样性 · 置信度校准" : "可解释分数"}
+          value={evalData?.embeddingActive ? "混合语义" : "混合向量"}
+          hint={result?.mmrApplied ? "MMR 多样性 · 冲突检测 · 置信度校准" : "可解释分数"}
           icon="search"
           tone="amber"
         />

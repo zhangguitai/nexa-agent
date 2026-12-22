@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { clearRuntimeRuns, listRuntimeRuns } from "../services/api";
 import { useAppStore } from "../store/useAppStore";
 import { useToastStore } from "../store/useToastStore";
+import { EvidencePack } from "../components/EvidencePack";
 import { Icon } from "../components/Icon";
 import { MetricCard } from "../components/MetricCard";
 import { PageHeader } from "../components/PageHeader";
@@ -224,6 +225,7 @@ export function RunsView() {
   const successCount = mergedRuns.filter((run) => run.status === "success").length;
   const successRate = mergedRuns.length ? Math.round((successCount / mergedRuns.length) * 100) : 0;
   const totalSources = mergedRuns.reduce((sum, run) => sum + (run.sources ?? 0), 0);
+  const sealedRuns = mergedRuns.filter((run) => Boolean(run.evidenceSeal || run.evidence?.seal)).length;
   const multiAgentRuns = mergedRuns.filter(
     (run) => run.agent.includes("多智能体") || run.trigger === "真实工作流",
   ).length;
@@ -333,6 +335,7 @@ export function RunsView() {
             ))}
           </div>
           <div className="runs-toolbar-right">
+            <span className="trace-badge">已封存证据包 {sealedRuns}</span>
             <span className="trace-badge">{visible.length} 条记录</span>
           </div>
         </div>
@@ -394,6 +397,7 @@ export function RunsView() {
                 </button>
                 {expanded === run.id ? (
                   <div className="run-detail">
+                    {run.evidence ? <EvidencePack bundle={run.evidence} /> : null}
                     <div className="run-output-card replay-card">
                       <div className="run-detail-title">
                         <span className="section-kicker">RUN REPLAY</span>
@@ -437,7 +441,7 @@ export function RunsView() {
             <span>
               显示 {visible.length} / {mergedRuns.length} 条
             </span>
-            <span>服务端运行账本 + 本地浏览历史 · 支持 JSON 导出</span>
+            <span>服务端运行账本 + 本地历史 · 证据包 SHA-256 封存 · 支持 JSON 导出</span>
           </div>
         </div>
       </div>

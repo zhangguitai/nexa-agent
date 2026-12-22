@@ -2,6 +2,8 @@ import type {
   ApprovalAction,
   AudioTranscription,
   AuditVerifyResult,
+  EvidenceBundle,
+  EvidenceVerifyResult,
   HealthInfo,
   KnowledgeDeleteResult,
   KnowledgeDoc,
@@ -122,6 +124,22 @@ export function ingestKnowledge(payload: { title: string; type: string; content:
   persisted: boolean;
 }> {
   return postJson("/api/knowledge/ingest", payload);
+}
+
+export function ingestKnowledgeUrl(url: string): Promise<{
+  ok: boolean;
+  document: KnowledgeDoc;
+  duplicate: boolean;
+  documentsCount: number;
+  chunks: number;
+  persisted: boolean;
+  sourceUrl: string;
+}> {
+  return postJson("/api/knowledge/ingest-url", { url });
+}
+
+export function verifyEvidenceBundle(bundle: EvidenceBundle): Promise<EvidenceVerifyResult> {
+  return postJson<EvidenceVerifyResult>("/api/evidence/verify", { bundle });
 }
 
 export function planWorkflow(

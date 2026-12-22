@@ -61,6 +61,15 @@ export interface GroundingClaim {
   citation: number | null;
   sourceIndex: number | null;
   sourceTitle: string | null;
+  numbers?: string[];
+  numericWarning?: boolean;
+}
+
+export interface EvidenceContribution {
+  sourceIndex: number;
+  title: string;
+  marginal: number;
+  supportWithout: number;
 }
 
 export interface GroundingReport {
@@ -75,8 +84,56 @@ export interface GroundingReport {
   supportedClaims?: number;
   claimCoverage?: number;
   unsupportedClaims?: string[];
+  numericMismatches?: string[];
+  evidenceContribution?: EvidenceContribution[];
   claims?: GroundingClaim[];
   note?: string;
+}
+
+export interface EvidenceSource {
+  id: string;
+  title: string;
+  type: string;
+  score: number;
+  snippet: string;
+  snippetSha256: string;
+}
+
+export interface EvidenceBundle {
+  schema: string;
+  id: string;
+  createdAt: string;
+  mode: string;
+  model: string;
+  question: string;
+  answer: { text: string; chars: number; sha256: string };
+  sources: EvidenceSource[];
+  grounding: GroundingReport | null;
+  safety: Record<string, unknown> | null;
+  review: AgentReview | null;
+  prompt: { version: string; sha256: string };
+  policy: { version: string; sha256: string };
+  traces: Array<{ label: string; status: string; detail: string }>;
+  manifest: { algorithm: string; canonicalization: string; itemCount: number; note: string };
+  seal: string;
+}
+
+export interface EvidenceVerifyResult {
+  ok: boolean;
+  valid: boolean;
+  checks: Array<{ name: string; label: string; ok: boolean; detail: string }>;
+  seal: string;
+  computedSeal: string;
+  schema?: string;
+  verifiedAt?: string;
+}
+
+export interface KnowledgeConflict {
+  metric: string;
+  unit: string;
+  sharedTerms: string[];
+  values: Array<{ docId: string; title: string; value: number; sentence: string }>;
+  note: string;
 }
 
 export interface ChatMessage {
@@ -96,6 +153,7 @@ export interface ChatMessage {
   mode?: RuntimeMode;
   safety?: { blocked: boolean; risks: SafetyRisk[] };
   grounding?: GroundingReport;
+  evidence?: EvidenceBundle;
 }
 
 export interface Conversation {
@@ -136,6 +194,8 @@ export interface RunRecord {
   events?: RunEvent[];
   outputPreview?: string;
   outputChars?: number;
+  evidence?: EvidenceBundle | null;
+  evidenceSeal?: string;
 }
 
 export type TaskColumn = "backlog" | "doing" | "review" | "done";
@@ -267,6 +327,7 @@ export interface RetrievedChunk {
   similarity: number;
   bm25: number;
   embeddingSimilarity?: number;
+  localSimilarity?: number;
   coverage: number;
   rank: number;
   snippet: string;
@@ -307,6 +368,13 @@ export interface RagQueryResult {
   confidence?: RetrievalConfidence;
   subQueries?: string[];
   fusion?: RagFusionInfo;
+  conflicts?: KnowledgeConflict[];
+  conflictSummary?: {
+    method: string;
+    checkedChunks: number;
+    factCount: number;
+    conflictCount: number;
+  };
 }
 
 export interface RagStrategyResult {
@@ -346,6 +414,16 @@ export interface RagEvalRow {
   unanswerable?: boolean;
   abstained?: boolean;
   topCoverage?: number;
+  type?: "single" | "multi" | "paraphrase" | "unanswerable" | string;
+}
+
+export interface RagEvalCategory {
+  label: string;
+  queries: number;
+  hitRate: number;
+  mrr: number;
+  ndcgAt5: number;
+  abstentionRate: number;
 }
 
 export interface RagBenchmarkStrategy {
@@ -389,6 +467,8 @@ export interface RagEvaluation {
     uniqueDocRate?: number;
   };
   strategies?: RagBenchmarkStrategy[];
+  categories?: Record<string, RagEvalCategory>;
+  localVectorActive?: boolean;
   calibration?: { abstentionRule: string; confidenceLevels: string[] };
   rows: RagEvalRow[];
 }
@@ -622,6 +702,7 @@ export interface MeasuredRoi {
     toolCalls: number;
     sources: number;
     replayableRuns: number;
+    sealedRuns: number;
   };
   evidence: {
     documents: number;
@@ -630,6 +711,7 @@ export interface MeasuredRoi {
     approvalsApproved: number;
     auditEntries: number;
     replayableRuns: number;
+    sealedRuns: number;
   };
   estimate: { savedMinutes: number; savedHours: number; note: string };
 }

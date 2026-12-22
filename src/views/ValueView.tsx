@@ -76,7 +76,7 @@ export function ValueView({ onNavigate }: { onNavigate: (view: ViewId) => void }
         `- 工具调用：${measured.ledger.toolCalls} 次 · 证据引用：${measured.ledger.sources} 条`,
         `- 人工处理基线（可调假设）：${measured.baseline.minutesPerRun} 分钟/次`,
         `- 实测累计节省：${measured.estimate.savedHours} 小时（${measured.estimate.savedMinutes} 分钟）`,
-        `- 可回放记录：${measured.evidence.replayableRuns} 条 · 审计记录：${measured.evidence.auditEntries} 条`,
+        `- 可回放记录：${measured.evidence.replayableRuns} 条 · 证据包已封存：${measured.ledger.sealedRuns} 条 · 审计记录：${measured.evidence.auditEntries} 条`,
       );
     } else {
       lines.push("- 尚未读取到实测数据，请刷新页面后重新导出。");
@@ -144,28 +144,32 @@ export function ValueView({ onNavigate }: { onNavigate: (view: ViewId) => void }
       <div className="value-metric-strip">
         <MetricCard
           label="知识库文档"
-          value={health?.ragDocuments ?? 20}
-          hint="支持用户导入"
+          value={health?.ragDocuments ?? 26}
+          hint="支持网页链接与文件导入"
           icon="book-open"
           tone="mint"
         />
         <MetricCard
           label="索引分块"
-          value={health?.ragChunks ?? 35}
-          hint={health?.ragRetrievalMode === "embedding+bm25-hybrid" ? "Embedding + BM25" : "BM25 + TF-IDF"}
+          value={health?.ragChunks ?? 47}
+          hint={
+            health?.ragRetrievalMode === "embedding+bm25-hybrid"
+              ? "Embedding + BM25"
+              : "BM25 + TF-IDF + 本地向量"
+          }
           icon="layers"
           tone="blue"
         />
         <MetricCard
           label="离线评测"
-          value="38 题"
-          hint="35 可回答 + 3 应拒答负样本"
+          value="65 题"
+          hint="58 可回答 + 7 应拒答 · 四类分层"
           icon="target"
           tone="violet"
         />
         <MetricCard
           label="MCP 工具"
-          value={health?.mcpTools ?? 7}
+          value={health?.mcpTools ?? 11}
           hint="JSON-RPC 2.0 可执行"
           icon="webhook"
           tone="amber"
@@ -216,9 +220,11 @@ export function ValueView({ onNavigate }: { onNavigate: (view: ViewId) => void }
                 <span>来自账本 trace 与 sources 字段聚合</span>
               </div>
               <div className="measured-stat">
-                <small>可回放记录</small>
-                <strong>{measured.ledger.replayableRuns}</strong>
-                <span>支持事件时间线逐帧回放</span>
+                <small>可回放 / 证据封存</small>
+                <strong>
+                  {measured.ledger.replayableRuns} / {measured.ledger.sealedRuns}
+                </strong>
+                <span>时间线回放 · SHA-256 可验证证据包</span>
               </div>
             </div>
             <div className="measured-calibrate">
@@ -396,12 +402,14 @@ export function ValueView({ onNavigate }: { onNavigate: (view: ViewId) => void }
           <button type="button" onClick={() => onNavigate("raglab")}>
             <Icon name="layers" size={18} />
             <strong>RAG 混合检索评测</strong>
-            <small>38 道评测题（含应拒答负样本）· Hit@5 / MRR / nDCG@5 / 拒答准确率实时计算</small>
+            <small>
+              65 道分层评测题（单跳 / 多文档 / 同义改写 / 应拒答）· Hit@5 / MRR / nDCG@5 / 拒答准确率实时计算
+            </small>
           </button>
           <button type="button" onClick={() => onNavigate("mcp")}>
             <Icon name="webhook" size={18} />
             <strong>MCP 协议调用</strong>
-            <small>7 个可执行工具 · initialize / tools/call / resources/read</small>
+            <small>11 个可执行工具（7 个策略白名单）· initialize / tools/call / resources/read</small>
           </button>
           <button type="button" onClick={() => onNavigate("safety")}>
             <Icon name="shield-check" size={18} />
