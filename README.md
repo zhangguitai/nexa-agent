@@ -2,7 +2,7 @@
 
 > AI Agent 智能体、混合 RAG 与多智能体工作流平台
 
-**技术文档（PDF，30 页）**：[`NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf`](NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档.pdf)
+**技术文档（PDF，30 页）**：[`NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档_v2.0.pdf`](NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档_v2.0.pdf)
 
 **演示视频（MP4，7 分 23 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4)（外挂字幕 [`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt)）
 
