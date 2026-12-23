@@ -4,7 +4,7 @@
 
 **技术文档（PDF，30 页）**：[`NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档_v2.0.pdf`](NEXA_Agent_Workspace_技术文档/NEXA_Agent_Workspace_技术文档_v2.0.pdf)
 
-**演示视频（MP4，7 分 23 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：随参赛材料单独提交（约 82MB，为控制仓库体积未纳入 Git），外挂字幕 [`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt)
+**演示视频（MP4，7 分 23 秒 · 1080p · 普通话旁白 + 内嵌字幕）**：[`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4)（仓库内为约 9MB 压缩版，分辨率仍为 1920×1080；约 82MB 的高清原版随参赛材料单独提交），外挂字幕 [`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt`](NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.srt)
 
 ## 团队信息
 
@@ -240,7 +240,7 @@ Dockerfile 采用多阶段构建：第一阶段 `npm ci && npm run build`，运�
 - **RAG 离线评测**（本地 BM25 + TF-IDF + 192 维字符向量混合 + MMR）：65/65 通过，Hit@5 = 100%，MRR@5 = 1.00，nDCG@5 = 1.00，拒答准确率 100%；分层结果覆盖单跳、多文档、同义改写与应拒答负样本。
 - **策略消融**：同一问题可比较 BM25-only、TF-IDF-only、本地 192 维字符向量、Hybrid、Hybrid + MMR 与可选远端 Embedding，返回 Top1、耗时、独立文档数与置信度。
 - **生产构建**：CSS gzip 约 26.0KB，入口 JS gzip 约 14.2KB，公共 vendor gzip 约 78.1KB，12 个视图按需拆包；证据包组件独立分包。
-- **演示视频**：`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`（1920×1080 / H.264 + AAC / 25fps / 7 分 23 秒，16 个场景、123 条字幕），包含片头片尾、章节标签、真实应用演示、动态信息页、普通话旁白与内嵌字幕；文件约 82MB，随参赛材料单独提交。
+- **演示视频**：`NEXA_Agent_Workspace_演示视频/NEXA_Agent_Workspace_演示视频.mp4`（1920×1080 / H.264 + AAC / 25fps / 7 分 23 秒，16 个场景、123 条字幕），包含片头片尾、章节标签、真实应用演示、动态信息页、普通话旁白与内嵌字幕；仓库内为约 9MB 的 1080p 压缩版（CRF 41 重编码，单声道 48kbps 音频），约 82MB 的高清原版随参赛材料单独提交。
 
 ## 技术边界说明
 
